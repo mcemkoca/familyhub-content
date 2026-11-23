@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-16",
+ "checked": "2026-11-23",
  "note": "Hikâyeler FamilyHub'ın kendi anlatımıdır ve telefonun sesiyle okunur. Sesli kitaplar LibriVox gönüllülerinin kamu malı (public domain) kayıtlarıdır; archive.org'dan dinlenir. Yeni kitaplar her hafta otomatik eklenir — dinlerken yanında olun.",
  "bands": [
   {
@@ -3591,6 +3591,1070 @@
      "f": "grimmsfairytales_63_grimm_64kb.mp3",
      "t": "63 - About The Grimms",
      "s": 113
+    }
+   ],
+   "premium": true,
+   "auto": true
+  },
+  {
+   "id": "lv-dik-trom-4-1104-librivox",
+   "kind": "audio",
+   "lang": "nl",
+   "bands": [
+    "6-12"
+   ],
+   "title": "Dik Trom en zijn Dorpsgenooten",
+   "author": "Cornelis Johannes Kieviet",
+   "minutes": 320,
+   "license": "public-domain",
+   "source": "LibriVox · archive.org",
+   "page": "https://archive.org/details/dik_trom_4_1104_librivox",
+   "base": "https://archive.org/download/dik_trom_4_1104_librivox/",
+   "tracks": [
+    {
+     "f": "trom4_01_kieviet_64kb.mp3",
+     "t": "01: Dik en zijn verjaarcadeautje voor Anneke",
+     "s": 1283
+    },
+    {
+     "f": "trom4_02_kieviet_64kb.mp3",
+     "t": "02: Dik krijgt nieuwe buren",
+     "s": 1370
+    },
+    {
+     "f": "trom4_03_kieviet_64kb.mp3",
+     "t": "03: 'Dag Dik, - hier is Gerrit!'",
+     "s": 1064
+    },
+    {
+     "f": "trom4_04_kieviet_64kb.mp3",
+     "t": "04: Het gestoorde rekenuurtje",
+     "s": 1406
+    },
+    {
+     "f": "trom4_05_kieviet_64kb.mp3",
+     "t": "05: De jongens maken een afspraak",
+     "s": 1186
+    },
+    {
+     "f": "trom4_06_kieviet_64kb.mp3",
+     "t": "06: De vrek krijgt een cadeau",
+     "s": 1363
+    },
+    {
+     "f": "trom4_07_kieviet_64kb.mp3",
+     "t": "07: De vrek, de gummi-stok, de aap en de veldwachter",
+     "s": 1314
+    },
+    {
+     "f": "trom4_08_kieviet_64kb.mp3",
+     "t": "08: Dik verloot jonge konijntjes",
+     "s": 1437
+    },
+    {
+     "f": "trom4_09_kieviet_64kb.mp3",
+     "t": "09: De vrek gaat zich beklagen",
+     "s": 2094
+    },
+    {
+     "f": "trom4_10_kieviet_64kb.mp3",
+     "t": "10: Vreemd bezoek",
+     "s": 1085
+    },
+    {
+     "f": "trom4_11_kieviet_64kb.mp3",
+     "t": "11: Dik neemt onverwachts deel aan den optocht",
+     "s": 1157
+    },
+    {
+     "f": "trom4_12_kieviet_64kb.mp3",
+     "t": "12: In het paardenspel",
+     "s": 1459
+    },
+    {
+     "f": "trom4_13_kieviet_64kb.mp3",
+     "t": "13: Na de pauze",
+     "s": 1335
+    },
+    {
+     "f": "trom4_14_kieviet_64kb.mp3",
+     "t": "14: Het schoolfeest",
+     "s": 1677
+    }
+   ],
+   "premium": true,
+   "auto": true
+  },
+  {
+   "id": "lv-afkes-tiental-1001-librivox",
+   "kind": "audio",
+   "lang": "nl",
+   "bands": [
+    "6-12"
+   ],
+   "title": "Afke's tiental",
+   "author": "Nienke van Hichtum",
+   "minutes": 262,
+   "license": "public-domain",
+   "source": "LibriVox · archive.org",
+   "page": "https://archive.org/details/afkes_tiental_1001_librivox",
+   "base": "https://archive.org/download/afkes_tiental_1001_librivox/",
+   "tracks": [
+    {
+     "f": "afkestiental_01_vanhichtum_64kb.mp3",
+     "t": "01 - Eerste deel",
+     "s": 1310
+    },
+    {
+     "f": "afkestiental_02_vanhichtum_64kb.mp3",
+     "t": "02 - Tweede deel: Wat Jetse uitvoerde",
+     "s": 1336
+    },
+    {
+     "f": "afkestiental_03_vanhichtum_64kb.mp3",
+     "t": "03 - Derde deel",
+     "s": 1201
+    },
+    {
+     "f": "afkestiental_04_vanhichtum_64kb.mp3",
+     "t": "04 - Vierde deel: Er komt bezoek",
+     "s": 906
+    },
+    {
+     "f": "afkestiental_05_vanhichtum_64kb.mp3",
+     "t": "05 - Vijfde deel: De zusjes gaan de wereld in",
+     "s": 1704
+    },
+    {
+     "f": "afkestiental_06_vanhichtum_64kb.mp3",
+     "t": "06 - Zesde deel: Marten op zijn praatstoel",
+     "s": 1145
+    },
+    {
+     "f": "afkestiental_07_vanhichtum_64kb.mp3",
+     "t": "07 - Zevende deel: Marten op zijn praatstoel (vervolg)",
+     "s": 1088
+    },
+    {
+     "f": "afkestiental_08_vanhichtum_64kb.mp3",
+     "t": "08 - Achtste deel: Waar is Wiebe?",
+     "s": 1662
+    },
+    {
+     "f": "afkestiental_09_vanhichtum_64kb.mp3",
+     "t": "09 - Negende deel: Een verrassing",
+     "s": 658
+    },
+    {
+     "f": "afkestiental_10_vanhichtum_64kb.mp3",
+     "t": "10 - Tiende deel: Een dag op 't water",
+     "s": 1198
+    },
+    {
+     "f": "afkestiental_11_vanhichtum_64kb.mp3",
+     "t": "11 - Elfde deel: Een dag op 't water (vervolg)",
+     "s": 1888
+    },
+    {
+     "f": "afkestiental_12_vanhichtum_64kb.mp3",
+     "t": "12 - Twaalfde deel: Bij moeder thuis",
+     "s": 1633
+    }
+   ],
+   "premium": true,
+   "auto": true
+  },
+  {
+   "id": "lv-contesdumagasindesenfants-1002-librivox",
+   "kind": "audio",
+   "lang": "fr",
+   "bands": [
+    "6-12"
+   ],
+   "title": "Contes du Magasin des enfants",
+   "author": "Jeanne Marie Leprince de Beaumont",
+   "minutes": 265,
+   "license": "public-domain",
+   "source": "LibriVox · archive.org",
+   "page": "https://archive.org/details/contesdumagasindesenfants_1002_librivox",
+   "base": "https://archive.org/download/contesdumagasindesenfants_1002_librivox/",
+   "tracks": [
+    {
+     "f": "contes_01_cheri_leprince_64kb.mp3",
+     "t": "01 - Le Prince Cheri",
+     "s": 1720
+    },
+    {
+     "f": "contes_02_curiosite_leprince_64kb.mp3",
+     "t": "02 - La Curiosite",
+     "s": 299
+    },
+    {
+     "f": "contes_03_bellebete_leprince_64kb.mp3",
+     "t": "03 - La Belle et la Bete",
+     "s": 1993
+    },
+    {
+     "f": "contes_04_fatalfortune_leprince_64kb.mp3",
+     "t": "04 - Le Prince Fatal et le Prince Fortune",
+     "s": 1239
+    },
+    {
+     "f": "contes_05_charmant_leprince_64kb.mp3",
+     "t": "05 - Le Prince Charmant",
+     "s": 980
+    },
+    {
+     "f": "contes_06_veuve2filles_leprince_64kb.mp3",
+     "t": "06 - La Veuve et ses deux filles",
+     "s": 666
+    },
+    {
+     "f": "contes_07_desir_leprince_64kb.mp3",
+     "t": "07 - Le Prince Desir",
+     "s": 846
+    },
+    {
+     "f": "contes_08_auroreaimee_leprince_64kb.mp3",
+     "t": "08 - Aurore et Aimee",
+     "s": 1166
+    },
+    {
+     "f": "contes_09_3souhaits_leprince_64kb.mp3",
+     "t": "09 - Conte des trois souhaits",
+     "s": 289
+    },
+    {
+     "f": "contes_10_pecheurvoyageur_leprince_64kb.mp3",
+     "t": "10 - Conte du pecheur et du voyageur",
+     "s": 669
+    },
+    {
+     "f": "contes_11_joliette_leprince_64kb.mp3",
+     "t": "11 - Joliette",
+     "s": 926
+    },
+    {
+     "f": "contes_12_tity_1_leprince_64kb.mp3",
+     "t": "12 - 1 - Le prince Tity",
+     "s": 1378
+    },
+    {
+     "f": "contes_13_tity_2_leprince_64kb.mp3",
+     "t": "13 - 2 - Le prince Tity",
+     "s": 1568
+    },
+    {
+     "f": "contes_14_spirituel_leprince_64kb.mp3",
+     "t": "14 - Le Prince Spirituel",
+     "s": 840
+    },
+    {
+     "f": "contes_15_belotelaidronette_leprince_64kb.mp3",
+     "t": "15 - Belote et Laidronette",
+     "s": 1346
+    }
+   ],
+   "premium": true,
+   "auto": true
+  },
+  {
+   "id": "lv-fables-de-la-fontaine-01-jl-0809-librivox",
+   "kind": "audio",
+   "lang": "fr",
+   "bands": [
+    "6-12"
+   ],
+   "title": "Fables de La Fontaine, livre 01",
+   "author": "La Fontaine, Jean de",
+   "minutes": 52,
+   "license": "public-domain",
+   "source": "LibriVox · archive.org",
+   "page": "https://archive.org/details/fables_de_la_fontaine_01_jl_0809_librivox",
+   "base": "https://archive.org/download/fables_de_la_fontaine_01_jl_0809_librivox/",
+   "tracks": [
+    {
+     "f": "fables01_00_lafontaine_jl_64kb.mp3",
+     "t": "00 - A Monseigneur le Dauphin",
+     "s": 347
+    },
+    {
+     "f": "fables01_01_lafontaine_jl_64kb.mp3",
+     "t": "01 - La Cigale et la Fourmi",
+     "s": 88
+    },
+    {
+     "f": "fables01_02_lafontaine_jl_64kb.mp3",
+     "t": "02 - Le Corbeau et le Renard",
+     "s": 98
+    },
+    {
+     "f": "fables01_03_lafontaine_jl_64kb.mp3",
+     "t": "03 - La Grenouille qui veut se faire plus grosse que le Boeuf",
+     "s": 96
+    },
+    {
+     "f": "fables01_04_lafontaine_jl_64kb.mp3",
+     "t": "04 - Les Deux Mulets",
+     "s": 100
+    },
+    {
+     "f": "fables01_05_lafontaine_jl_64kb.mp3",
+     "t": "05 - Le Loup et le Chien",
+     "s": 177
+    },
+    {
+     "f": "fables01_06_lafontaine_jl_64kb.mp3",
+     "t": "06 - La Genisse, la Chevre et la Brebis, en societe avec le Lion",
+     "s": 107
+    },
+    {
+     "f": "fables01_07_lafontaine_jl_64kb.mp3",
+     "t": "07 - La Besace",
+     "s": 160
+    },
+    {
+     "f": "fables01_08_lafontaine_jl_64kb.mp3",
+     "t": "08 - L'Hirondelle et les petits Oiseaux",
+     "s": 208
+    },
+    {
+     "f": "fables01_09_lafontaine_jl_64kb.mp3",
+     "t": "09 - Le Rat de ville et le Rat des champs",
+     "s": 99
+    },
+    {
+     "f": "fables01_10_lafontaine_jl_64kb.mp3",
+     "t": "10 - Le Loup et l'Agneau",
+     "s": 120
+    },
+    {
+     "f": "fables01_11_lafontaine_jl_64kb.mp3",
+     "t": "11 - L'Homme et son Image",
+     "s": 132
+    },
+    {
+     "f": "fables01_12_lafontaine_jl_64kb.mp3",
+     "t": "12 - Le Dragon a plusieurs tetes et le Dragon a plusieurs queues",
+     "s": 133
+    },
+    {
+     "f": "fables01_13_lafontaine_jl_64kb.mp3",
+     "t": "13 - Les Voleurs et l'Ane",
+     "s": 79
+    },
+    {
+     "f": "fables01_14_lafontaine_jl_64kb.mp3",
+     "t": "14 - Simonide preserve par les Dieux",
+     "s": 258
+    },
+    {
+     "f": "fables01_15_lafontaine_jl_64kb.mp3",
+     "t": "15 - La Mort et le Malheureux",
+     "s": 94
+    },
+    {
+     "f": "fables01_16_lafontaine_jl_64kb.mp3",
+     "t": "16 - La Mort et le Bucheron",
+     "s": 101
+    },
+    {
+     "f": "fables01_17_lafontaine_jl_64kb.mp3",
+     "t": "17 - L'Homme entre deux ages et ses deux Maitresses",
+     "s": 134
+    },
+    {
+     "f": "fables01_18_lafontaine_jl_64kb.mp3",
+     "t": "18 - Le Renard et la Cigogne",
+     "s": 125
+    },
+    {
+     "f": "fables01_19_lafontaine_jl_64kb.mp3",
+     "t": "19 - L'Enfant et le Maitre d'ecole",
+     "s": 125
+    },
+    {
+     "f": "fables01_20_lafontaine_jl_64kb.mp3",
+     "t": "20 - Le Coq et la Perle",
+     "s": 65
+    },
+    {
+     "f": "fables01_21_lafontaine_jl_64kb.mp3",
+     "t": "21 - Les Frelons et les Mouches a miel",
+     "s": 152
+    },
+    {
+     "f": "fables01_22_lafontaine_jl_64kb.mp3",
+     "t": "22 - Le Chene et le Roseau",
+     "s": 144
+    }
+   ],
+   "premium": true,
+   "auto": true
+  },
+  {
+   "id": "lv-american-indian-tales-librivox",
+   "kind": "audio",
+   "lang": "en",
+   "bands": [
+    "6-12"
+   ],
+   "title": "American Indian Fairy Tales",
+   "author": "William Trowbridge Larned",
+   "minutes": 169,
+   "license": "public-domain",
+   "source": "LibriVox · archive.org",
+   "page": "https://archive.org/details/american_indian_tales_librivox",
+   "base": "https://archive.org/download/american_indian_tales_librivox/",
+   "tracks": [
+    {
+     "f": "american_indian_fairy_tales_01_64kb.mp3",
+     "t": "1:Iagoo, The Story-Teller",
+     "s": 300
+    },
+    {
+     "f": "american_indian_fairy_tales_02_64kb.mp3",
+     "t": "2:Shin-ge-bis Fools The North Wind",
+     "s": 800
+    },
+    {
+     "f": "american_indian_fairy_tales_03_64kb.mp3",
+     "t": "3:The Little Boy And Girl In The Clouds",
+     "s": 832
+    },
+    {
+     "f": "american_indian_fairy_tales_04_64kb.mp3",
+     "t": "4:The Child Of The Evening Star",
+     "s": 1467
+    },
+    {
+     "f": "american_indian_fairy_tales_05_64kb.mp3",
+     "t": "5:The Boy Who Snared The Sun",
+     "s": 948
+    },
+    {
+     "f": "american_indian_fairy_tales_06_64kb.mp3",
+     "t": "6:How The Summer Came",
+     "s": 1201
+    },
+    {
+     "f": "american_indian_fairy_tales_07_64kb.mp3",
+     "t": "7:Grasshopper",
+     "s": 1769
+    },
+    {
+     "f": "american_indian_fairy_tales_08_64kb.mp3",
+     "t": "8:Mish-o-sha, The Magician",
+     "s": 1944
+    },
+    {
+     "f": "american_indian_fairy_tales_09_64kb.mp3",
+     "t": "9:The Fairy Bride",
+     "s": 887
+    }
+   ],
+   "premium": true,
+   "auto": true
+  },
+  {
+   "id": "lv-junior-classics-vol1-librivox",
+   "kind": "audio",
+   "lang": "en",
+   "bands": [
+    "6-12"
+   ],
+   "title": "The Junior Classics",
+   "author": "William Patten",
+   "minutes": 870,
+   "license": "public-domain",
+   "source": "LibriVox · archive.org",
+   "page": "https://archive.org/details/junior_classics_vol1_librivox",
+   "base": "https://archive.org/download/junior_classics_vol1_librivox/",
+   "tracks": [
+    {
+     "f": "junior-classics-vol1_000_patten_64kb.mp3",
+     "t": "000 - Preface by William Patten",
+     "s": 484
+    },
+    {
+     "f": "junior-classics-vol1_001_patten_64kb.mp3",
+     "t": "001 - Manabozho, The Mischief Maker by H.R. Schoolcraft",
+     "s": 795
+    },
+    {
+     "f": "junior-classics-vol1_002_patten_64kb.mp3",
+     "t": "002 - The Woodpecker by H. R. Schoolcraft",
+     "s": 554
+    },
+    {
+     "f": "junior-classics-vol1_003_patten_64kb.mp3",
+     "t": "003 - Why the Diver Duck has So Few Tail Feathers by H. R. Schoolcraft",
+     "s": 234
+    },
+    {
+     "f": "junior-classics-vol1_004_patten_64kb.mp3",
+     "t": "004 - Manabozho is Changed into a Wolf by H.R. Schoolcraft",
+     "s": 355
+    },
+    {
+     "f": "junior-classics-vol1_005_patten_64kb.mp3",
+     "t": "005 - Manabozho is Robbed by the Wolves by H. R. Schoolcraft",
+     "s": 218
+    },
+    {
+     "f": "junior-classics-vol1_006_patten_64kb.mp3",
+     "t": "006 - Manabozho and the Woodpeckers by H. R. Schoolcraft",
+     "s": 397
+    },
+    {
+     "f": "junior-classics-vol1_007_patten_64kb.mp3",
+     "t": "007 - The Boy and the Wolves retold by Andrew Lang",
+     "s": 336
+    },
+    {
+     "f": "junior-classics-vol1_008_patten_64kb.mp3",
+     "t": "008 - The Indian Who Lost His Wife by Andrew Lang",
+     "s": 346
+    },
+    {
+     "f": "junior-classics-vol1_009_patten_64kb.mp3",
+     "t": "009 - Punchkin by E. Frere",
+     "s": 1863
+    },
+    {
+     "f": "junior-classics-vol1_010_patten_64kb.mp3",
+     "t": "010 - The Sun, Moon, and Wind by E. Frere",
+     "s": 229
+    },
+    {
+     "f": "junior-classics-vol1_011_patten_64kb.mp3",
+     "t": "011 - Why the Fish Laughed by Joseph Jacobs",
+     "s": 854
+    },
+    {
+     "f": "junior-classics-vol1_012_patten_64kb.mp3",
+     "t": "012 - The Farmer and Money Lender by Joseph Jacobs",
+     "s": 388
+    },
+    {
+     "f": "junior-classics-vol1_013_patten_64kb.mp3",
+     "t": "013 - Pride Goeth Before a Fall by Joseph Jacob",
+     "s": 313
+    },
+    {
+     "f": "junior-classics-vol1_014_patten_64kb.mp3",
+     "t": "014 - The Wicked Sons by Joseph Jacob",
+     "s": 163
+    },
+    {
+     "f": "junior-classics-vol1_015_patten_64kb.mp3",
+     "t": "015 -The Tiger, the Brahman, and the Jackal by Flora Annie Steel",
+     "s": 333
+    },
+    {
+     "f": "junior-classics-vol1_016_patten_64kb.mp3",
+     "t": "016 - Lambikin by Flora Annie Steel",
+     "s": 291
+    },
+    {
+     "f": "junior-classics-vol1_017_patten_64kb.mp3",
+     "t": "017 - The Rat's Wedding by Flora Annie Steel",
+     "s": 866
+    },
+    {
+     "f": "junior-classics-vol1_018_patten_64kb.mp3",
+     "t": "018 - The Jackal and the Partridge by Flora Annie Steel",
+     "s": 407
+    },
+    {
+     "f": "junior-classics-vol1_019_patten_64kb.mp3",
+     "t": "019 - The Jackal and The Crocodile by Flora Annie Steel",
+     "s": 370
+    },
+    {
+     "f": "junior-classics-vol1_020_patten_64kb.mp3",
+     "t": "020 - The Jackal and The Iguana by Flora Annie Steel",
+     "s": 343
+    },
+    {
+     "f": "junior-classics-vol1_021_patten_64kb.mp3",
+     "t": "021 - The Bear's Very Bad Bargain - by Flora Annie Steel",
+     "s": 569
+    },
+    {
+     "f": "junior-classics-vol1_022_patten_64kb.mp3",
+     "t": "Chapter 22 - The Thief and the Fox by Ramaswami Raju",
+     "s": 99
+    },
+    {
+     "f": "junior-classics-vol1_023_patten_64kb.mp3",
+     "t": "023 - The Farmer and the Fox by Ramaswami Raju",
+     "s": 110
+    },
+    {
+     "f": "junior-classics-vol1_024_patten_64kb.mp3",
+     "t": "024 - The Fools and the Drum by Ramaswami Raju",
+     "s": 97
+    },
+    {
+     "f": "junior-classics-vol1_025_patten_64kb.mp3",
+     "t": "025 - The Lion and the Goat by Ramaswami Raju",
+     "s": 155
+    },
+    {
+     "f": "junior-classics-vol1_026_patten_64kb.mp3",
+     "t": "026 - The Glowworm and the Jackdaw by Ramaswami Raju",
+     "s": 96
+    },
+    {
+     "f": "junior-classics-vol1_027_patten_64kb.mp3",
+     "t": "027 - The Camel and the Pig by Ramaswami Raju",
+     "s": 115
+    },
+    {
+     "f": "junior-classics-vol1_028_patten_64kb.mp3",
+     "t": "028 - The Dog and the Dog Dealer by Ramaswami Raju",
+     "s": 84
+    },
+    {
+     "f": "junior-classics-vol1_029_patten_64kb.mp3",
+     "t": "029 - The Tiger, the Fox, and the Hunters by Ramaswami Raju",
+     "s": 145
+    },
+    {
+     "f": "junior-classics-vol1_030_patten_64kb.mp3",
+     "t": "030 - The Sea, the Fox, and the Wolf by Ramaswami Raju",
+     "s": 97
+    },
+    {
+     "f": "junior-classics-vol1_031_patten_64kb.mp3",
+     "t": "031 - The Fox in the Well by Ramaswami Raju",
+     "s": 126
+    },
+    {
+     "f": "junior-classics-vol1_032_patten_64kb.mp3",
+     "t": "032 - Ashiepattle and his Goodly Crew by By P. C. AsbjÃÂÃÂ¶rnsen",
+     "s": 1110
+    },
+    {
+     "f": "junior-classics-vol1_033_patten_64kb.mp3",
+     "t": "033 - The Squire's Bride by P.C. AsbjÃÂÃÂ¶rnsen",
+     "s": 372
+    },
+    {
+     "f": "junior-classics-vol1_034_patten_64kb.mp3",
+     "t": "034 - The Doll in the Grass - P.C. AsbjÃÂÃÂ¶rnsen",
+     "s": 300
+    },
+    {
+     "f": "junior-classics-vol1_035_patten_64kb.mp3",
+     "t": "035 - The Bear and the Fox by P. C. AsbjÃÂÃÂ¶rnsen",
+     "s": 501
+    },
+    {
+     "f": "junior-classics-vol1_036_patten_64kb.mp3",
+     "t": "036 - The Lad Who Went to the North Wind by Sir George W. Dasent",
+     "s": 429
+    },
+    {
+     "f": "junior-classics-vol1_037_patten_64kb.mp3",
+     "t": "037 - The Man Who Was to Mind the House by Sir George Webbe Dasent",
+     "s": 276
+    },
+    {
+     "f": "junior-classics-vol1_038_patten_64kb.mp3",
+     "t": "038 - How One Went Out to Woo By Sir George Webbe Dasent",
+     "s": 90
+    },
+    {
+     "f": "junior-classics-vol1_039_patten_64kb.mp3",
+     "t": "039 - Why the Bear is Stumpy by Sir George W. Dasent",
+     "s": 122
+    },
+    {
+     "f": "junior-classics-vol1_040_patten_64kb.mp3",
+     "t": "040 - Boots and the Princess by Sir George W. Dasent",
+     "s": 238
+    },
+    {
+     "f": "junior-classics-vol1_041_patten_64kb.mp3",
+     "t": "041 - The Witch in the Stone Boat retold by Andrew Lang",
+     "s": 678
+    },
+    {
+     "f": "junior-classics-vol1_042_patten_64kb.mp3",
+     "t": "042 - The Snuff Box by Paul SÃÂÃÂ©billot",
+     "s": 595
+    },
+    {
+     "f": "junior-classics-vol1_043_patten_64kb.mp3",
+     "t": "043 - The Golden Blackbird by Paul Sebillot",
+     "s": 661
+    },
+    {
+     "f": "junior-classics-vol1_044_patten_64kb.mp3",
+     "t": "044 - The Half-Chick by Andrew Lang",
+     "s": 488
+    },
+    {
+     "f": "junior-classics-vol1_045_patten_64kb.mp3",
+     "t": "045 - The Three Brothers by Hermann R Kletke",
+     "s": 422
+    },
+    {
+     "f": "junior-classics-vol1_046_patten_64kb.mp3",
+     "t": "046 - The Glass Mountain by Hermann Kletke",
+     "s": 605
+    },
+    {
+     "f": "junior-classics-vol1_047_patten_64kb.mp3",
+     "t": "047 - Huntsman the Unlucky by John T. Naake",
+     "s": 680
+    },
+    {
+     "f": "junior-classics-vol1_048_patten_64kb.mp3",
+     "t": "048 - Story of Little Simpleton by John T. Naake",
+     "s": 702
+    },
+    {
+     "f": "junior-classics-vol1_049_patten_64kb.mp3",
+     "t": "049 - The Golden Fish by Lillian M Gask",
+     "s": 388
+    },
+    {
+     "f": "junior-classics-vol1_050_patten_64kb.mp3",
+     "t": "050 - The Wonderful Hair by W. S. Karajich",
+     "s": 410
+    },
+    {
+     "f": "junior-classics-vol1_051_patten_64kb.mp3",
+     "t": "051 - The Language of Animals by W.S. Karajich",
+     "s": 559
+    },
+    {
+     "f": "junior-classics-vol1_052_patten_64kb.mp3",
+     "t": "052 - The Emperor Trojan's Goat's Ears by W S Karajich",
+     "s": 296
+    },
+    {
+     "f": "junior-classics-vol1_053_patten_64kb.mp3",
+     "t": "053 - The Maiden Who Was Wiser Than the King by W.S. Karajich",
+     "s": 412
+    },
+    {
+     "f": "junior-classics-vol1_054_patten_64kb.mp3",
+     "t": "054 - The Three Sons by Lady Gregory",
+     "s": 621
+    },
+    {
+     "f": "junior-classics-vol1_055_patten_64kb.mp3",
+     "t": "055 - Hok Lee and the Dwarfs by Andrew Lang",
+     "s": 702
+    },
+    {
+     "f": "junior-classics-vol1_056_patten_64kb.mp3",
+     "t": "056 - A Dreadful Boar by Adele M. Fielde",
+     "s": 343
+    },
+    {
+     "f": "junior-classics-vol1_057_patten_64kb.mp3",
+     "t": "057 - The Five Queer Brothers by Adele M. Fielde",
+     "s": 449
+    },
+    {
+     "f": "junior-classics-vol1_058_patten_64kb.mp3",
+     "t": "058 - The Accomplished and Lucky Teakettle by A. B. Mitford",
+     "s": 247
+    },
+    {
+     "f": "junior-classics-vol1_059_patten_64kb.mp3",
+     "t": "059 - The Adventures of Little Peachling by A. B. Mitford",
+     "s": 215
+    },
+    {
+     "f": "junior-classics-vol1_060_patten_64kb.mp3",
+     "t": "060 - The Two Lizards by Annie Ker",
+     "s": 234
+    },
+    {
+     "f": "junior-classics-vol1_061_patten_64kb.mp3",
+     "t": "061 - De King and De Peafowl by Mary P. Milne-Horne",
+     "s": 281
+    },
+    {
+     "f": "junior-classics-vol1_062_patten_64kb.mp3",
+     "t": "062 - Hansel and Grethel by W & J Grimm",
+     "s": 980
+    },
+    {
+     "f": "junior-classics-vol1_063_patten_64kb.mp3",
+     "t": "063 -Thumbling- by William and Jacob Grimm",
+     "s": 642
+    },
+    {
+     "f": "junior-classics-vol1_064_patten_64kb.mp3",
+     "t": "064 - The Six Swans by W. and J. Grimm",
+     "s": 695
+    },
+    {
+     "f": "junior-classics-vol1_065_patten_64kb.mp3",
+     "t": "065 - Snow-White and Rose-Red by William and Jacob Grimm",
+     "s": 973
+    },
+    {
+     "f": "junior-classics-vol1_066_patten_64kb.mp3",
+     "t": "066 - The Ugly Duckling by Hans Christian Andersen",
+     "s": 1388
+    },
+    {
+     "f": "junior-classics-vol1_067_patten_64kb.mp3",
+     "t": "067 - The Tinder-box by Hans Christian Andersen",
+     "s": 916
+    },
+    {
+     "f": "junior-classics-vol1_068_patten_64kb.mp3",
+     "t": "068 - The Constant Tin Soldier by Hans Christian Anderson",
+     "s": 593
+    },
+    {
+     "f": "junior-classics-vol1_069_patten_64kb.mp3",
+     "t": "069 - The Fir Tree by Hans Christian Andersen",
+     "s": 1315
+    },
+    {
+     "f": "junior-classics-vol1_070_patten_64kb.mp3",
+     "t": "070 -The Flying Trunk - by Hans Christian Andersen",
+     "s": 654
+    },
+    {
+     "f": "junior-classics-vol1_071_patten_64kb.mp3",
+     "t": "071 - The Darning Needle - By Hans C Andersen",
+     "s": 384
+    },
+    {
+     "f": "junior-classics-vol1_072_patten_64kb.mp3",
+     "t": "072 - Pen and Inkstand by Hans Christian Andersen",
+     "s": 372
+    },
+    {
+     "f": "junior-classics-vol1_073_patten_64kb.mp3",
+     "t": "073 - Cinderella - Retold by Miss Mulock",
+     "s": 982
+    },
+    {
+     "f": "junior-classics-vol1_074_patten_64kb.mp3",
+     "t": "074 - Little Red Riding Hood by Charles Perrault",
+     "s": 317
+    },
+    {
+     "f": "junior-classics-vol1_075_patten_64kb.mp3",
+     "t": "075 - The Story of the Three Bears by Robert Southey",
+     "s": 576
+    },
+    {
+     "f": "junior-classics-vol1_076_patten_64kb.mp3",
+     "t": "076 - Puss in Boots by Charles Perrault",
+     "s": 785
+    },
+    {
+     "f": "junior-classics-vol1_077_patten_64kb.mp3",
+     "t": "077 - Jack the Giant-Killer",
+     "s": 731
+    },
+    {
+     "f": "junior-classics-vol1_078_patten_64kb.mp3",
+     "t": "078 - Tom Thumb by Joseph Jacobs",
+     "s": 617
+    },
+    {
+     "f": "junior-classics-vol1_079_patten_64kb.mp3",
+     "t": "079 - Blue Beard by Charles Perrault",
+     "s": 711
+    },
+    {
+     "f": "junior-classics-vol1_080_patten_64kb.mp3",
+     "t": "080 - The Brave Little Tailor by Anonymous",
+     "s": 1131
+    },
+    {
+     "f": "junior-classics-vol1_081_patten_64kb.mp3",
+     "t": "081-The Sleeping Beauty in the Wood by Charles Perrault",
+     "s": 844
+    },
+    {
+     "f": "junior-classics-vol1_082_patten_64kb.mp3",
+     "t": "082 - The Fair One with Golden Locks by Miss Mulock",
+     "s": 1376
+    },
+    {
+     "f": "junior-classics-vol1_083_patten_64kb.mp3",
+     "t": "083 - Beauty and the Beast by Mme. d'AuLnoy",
+     "s": 1932
+    },
+    {
+     "f": "junior-classics-vol1_084_patten_64kb.mp3",
+     "t": "084 - Jack and the Beanstalk by Anonymous",
+     "s": 1572
+    },
+    {
+     "f": "junior-classics-vol1_085_patten_64kb.mp3",
+     "t": "085 - Hop-o'-My-Thumb by Joseph Jacobs",
+     "s": 1466
+    },
+    {
+     "f": "junior-classics-vol1_086_patten_64kb.mp3",
+     "t": "086 - The Goose-girl by Anonymous",
+     "s": 782
+    },
+    {
+     "f": "junior-classics-vol1_087_patten_64kb.mp3",
+     "t": "087 - He Who Knew Not Fear",
+     "s": 1351
+    },
+    {
+     "f": "junior-classics-vol1_088_patten_64kb.mp3",
+     "t": "088 - The Town Mouse and the Country Mouse by Aesop",
+     "s": 147
+    },
+    {
+     "f": "junior-classics-vol1_089_patten_64kb.mp3",
+     "t": "089 - The Man, Boy, and Donkey by Aesop",
+     "s": 121
+    },
+    {
+     "f": "junior-classics-vol1_090_patten_64kb.mp3",
+     "t": "090 - The Shepherd's Boy by Aesop",
+     "s": 82
+    },
+    {
+     "f": "junior-classics-vol1_091_patten_64kb.mp3",
+     "t": "091 - Androcles by Aesop",
+     "s": 125
+    },
+    {
+     "f": "junior-classics-vol1_092_patten_64kb.mp3",
+     "t": "092 - The Fox and the Stork by Aesop",
+     "s": 82
+    },
+    {
+     "f": "junior-classics-vol1_093_patten_64kb.mp3",
+     "t": "093 - The Crow and the Pitcher by Aesop",
+     "s": 91
+    },
+    {
+     "f": "junior-classics-vol1_094_patten_64kb.mp3",
+     "t": "094 - The Frogs Desiring a King, by Aesop",
+     "s": 151
+    },
+    {
+     "f": "junior-classics-vol1_095_patten_64kb.mp3",
+     "t": "095 - The Frog and the Ox by Aesop",
+     "s": 90
+    },
+    {
+     "f": "junior-classics-vol1_096_patten_64kb.mp3",
+     "t": "096 - The Cock and the Pearl by Aesop",
+     "s": 61
+    },
+    {
+     "f": "junior-classics-vol1_097_patten_64kb.mp3",
+     "t": "097 - The Fox Without a Tail by Aesop",
+     "s": 107
+    },
+    {
+     "f": "junior-classics-vol1_098_patten_64kb.mp3",
+     "t": "098 - The Fox and the Cat by Aesop",
+     "s": 98
+    },
+    {
+     "f": "junior-classics-vol1_099_patten_64kb.mp3",
+     "t": "099 - The Dog in the Manger by Aesop",
+     "s": 76
+    },
+    {
+     "f": "junior-classics-vol1_100_patten_64kb.mp3",
+     "t": "100 - The Fox and the Goat by Aesop",
+     "s": 88
+    },
+    {
+     "f": "junior-classics-vol1_101_patten_64kb.mp3",
+     "t": "101 - Belling the Cat by Aesop",
+     "s": 113
+    },
+    {
+     "f": "junior-classics-vol1_102_patten_64kb.mp3",
+     "t": "102 - The Jay and the Peacock by Aesop",
+     "s": 78
+    },
+    {
+     "f": "junior-classics-vol1_103_patten_64kb.mp3",
+     "t": "103 - The Ass and the Lap-Dog by Aesop",
+     "s": 104
+    },
+    {
+     "f": "junior-classics-vol1_104_patten_64kb.mp3",
+     "t": "104 - The Ant and the Grasshopper by Aesop",
+     "s": 96
+    },
+    {
+     "f": "junior-classics-vol1_105_patten_64kb.mp3",
+     "t": "105 - The Woodman and the Serpent by Aesop",
+     "s": 90
+    },
+    {
+     "f": "junior-classics-vol1_106_patten_64kb.mp3",
+     "t": "106 - The Milkmaid and her Pail by Aesop",
+     "s": 92
+    },
+    {
+     "f": "junior-classics-vol1_107_patten_64kb.mp3",
+     "t": "107 - The Lion and the Mouse by Aesop",
+     "s": 109
+    },
+    {
+     "f": "junior-classics-vol1_108_patten_64kb.mp3",
+     "t": "108 - Hercules and the Wagoner by Aesop",
+     "s": 89
+    },
+    {
+     "f": "junior-classics-vol1_109_patten_64kb.mp3",
+     "t": "109 - The Lion's Share by Aesop",
+     "s": 111
+    },
+    {
+     "f": "junior-classics-vol1_110_patten_64kb.mp3",
+     "t": "110 - The Crow and the Fox by Aesop",
+     "s": 100
+    },
+    {
+     "f": "junior-classics-vol1_111_patten_64kb.mp3",
+     "t": "111 - The Dog and the Shadow by Aesop",
+     "s": 84
+    },
+    {
+     "f": "junior-classics-vol1_112_patten_64kb.mp3",
+     "t": "112 - The Wolf and the Lamb by Aesop",
+     "s": 100
+    },
+    {
+     "f": "junior-classics-vol1_113_patten_64kb.mp3",
+     "t": "113 - The Bat, the Birds, and the Beasts by Aesop",
+     "s": 94
+    },
+    {
+     "f": "junior-classics-vol1_114_patten_64kb.mp3",
+     "t": "114 - The Belly and the Members by Aesop",
+     "s": 88
+    },
+    {
+     "f": "junior-classics-vol1_115_patten_64kb.mp3",
+     "t": "115 - The Fox and the Grapes by Aesop",
+     "s": 82
+    },
+    {
+     "f": "junior-classics-vol1_116_patten_64kb.mp3",
+     "t": "116 - The Swallow and the Birds - Aesop",
+     "s": 108
     }
    ],
    "premium": true,
