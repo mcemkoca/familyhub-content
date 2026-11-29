@@ -1,0 +1,19 @@
+{
+  "id": "turkish_shaban",
+  "title": "Translation of the Meanings of the Noble Qur'an - Turkish Translation - Shaaban British",
+  "translator": "QuranEnc kaydındaki ad: \"Shaaban British\" (turkish_shaban). Şaban Piriş olduğu henüz doğrulanmadı.",
+  "language": "tr",
+  "publisher": "QuranEnc.com",
+  "version": "v1.1.0-xml.1",
+  "updatedAt": "2019-12-26",
+  "sourceUrl": "https://quranenc.com/en/browse/turkish_shaban",
+  "licenceUrl": "https://quranenc.com/en/home/about/conditions",
+  "packUrl": "https://raw.githubusercontent.com/mcemkoca/familyhub-content/meal-turkish-shaban-v1.1.0/meal/turkish_shaban-v1.1.0-xml.1.xml.gz",
+  "compressedFile": "turkish_shaban-v1.1.0-xml.1.xml.gz",
+  "compressedSizeBytes": 316583,
+  "compressedSha256": "fbfb4b381e59660b37dc0f467752fd2f33001a5e28af952b0be7084cd9c9f7db",
+  "plainFile": "turkish_shaban.xml",
+  "plainSizeBytes": 1401534,
+  "plainSha256": "a8aa6032e3f8d7d1ddec27744867f6b862ec5d7140d5a843399f39a05c5afb6b",
+  "ayahCount": 6236
+}
