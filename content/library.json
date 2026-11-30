@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-23",
+ "checked": "2026-11-30",
  "note": "Hikâyeler FamilyHub'ın kendi anlatımıdır ve telefonun sesiyle okunur. Sesli kitaplar LibriVox gönüllülerinin kamu malı (public domain) kayıtlarıdır; archive.org'dan dinlenir. Yeni kitaplar her hafta otomatik eklenir — dinlerken yanında olun.",
  "bands": [
   {
@@ -4655,6 +4655,750 @@
      "f": "junior-classics-vol1_116_patten_64kb.mp3",
      "t": "116 - The Swallow and the Birds - Aesop",
      "s": 108
+    }
+   ],
+   "premium": true,
+   "auto": true
+  },
+  {
+   "id": "lv-dik-trom-3-1012-librivox",
+   "kind": "audio",
+   "lang": "nl",
+   "bands": [
+    "6-12"
+   ],
+   "title": "Toen Dik Trom een Jongen Was",
+   "author": "C. Joh. Kieviet",
+   "minutes": 342,
+   "license": "public-domain",
+   "source": "LibriVox · archive.org",
+   "page": "https://archive.org/details/dik_trom_3_1012_librivox",
+   "base": "https://archive.org/download/dik_trom_3_1012_librivox/",
+   "tracks": [
+    {
+     "f": "trom3_01_kieviet_64kb.mp3",
+     "t": "1: Toen Dik nog een jongen was",
+     "s": 848
+    },
+    {
+     "f": "trom3_02_kieviet_64kb.mp3",
+     "t": "2: Bij het koetshuis van de dokter",
+     "s": 775
+    },
+    {
+     "f": "trom3_03_kieviet_64kb.mp3",
+     "t": "3: Een heldendaad van de heks",
+     "s": 780
+    },
+    {
+     "f": "trom3_04_kieviet_64kb.mp3",
+     "t": "4: Hoe de paarden wijzer waren dan de jongens, en Dik een haasje ving",
+     "s": 838
+    },
+    {
+     "f": "trom3_05_kieviet_64kb.mp3",
+     "t": "5: Van duiven, knikkers en nog wat",
+     "s": 926
+    },
+    {
+     "f": "trom3_06_kieviet_64kb.mp3",
+     "t": "6: Hoe Dik een plannetje maakte",
+     "s": 605
+    },
+    {
+     "f": "trom3_07_kieviet_64kb.mp3",
+     "t": "7: Dik krijgt een hap zuurkool en veel geld",
+     "s": 887
+    },
+    {
+     "f": "trom3_08_kieviet_64kb.mp3",
+     "t": "8: Een mooie avond voor iedereen, behalve voor Bruin Boon",
+     "s": 882
+    },
+    {
+     "f": "trom3_09_kieviet_64kb.mp3",
+     "t": "9: Een treurige avond",
+     "s": 1010
+    },
+    {
+     "f": "trom3_10_kieviet_64kb.mp3",
+     "t": "10: De logé van mijnheer Denappel",
+     "s": 1033
+    },
+    {
+     "f": "trom3_11_kieviet_64kb.mp3",
+     "t": "11: Roeien en hengelen",
+     "s": 788
+    },
+    {
+     "f": "trom3_12_kieviet_64kb.mp3",
+     "t": "12: Het spookhuis",
+     "s": 728
+    },
+    {
+     "f": "trom3_13_kieviet_64kb.mp3",
+     "t": "13: Wat Dik in het spookhuis vond",
+     "s": 835
+    },
+    {
+     "f": "trom3_14_kieviet_64kb.mp3",
+     "t": "14: Hoe Dik een cadeau kreeg en het weer kwijt raakte",
+     "s": 793
+    },
+    {
+     "f": "trom3_15_kieviet_64kb.mp3",
+     "t": "15: Een regendag",
+     "s": 752
+    },
+    {
+     "f": "trom3_16_kieviet_64kb.mp3",
+     "t": "16: Dik krijgt het met Flipsen aan den stok",
+     "s": 820
+    },
+    {
+     "f": "trom3_17_kieviet_64kb.mp3",
+     "t": "17: Hoe Flipsen gestraft werd",
+     "s": 738
+    },
+    {
+     "f": "trom3_18_kieviet_64kb.mp3",
+     "t": "18: Hoe de baker voor een paling op de vlucht ging",
+     "s": 1013
+    },
+    {
+     "f": "trom3_19_kieviet_64kb.mp3",
+     "t": "19: Vreemdsoortige katten",
+     "s": 882
+    },
+    {
+     "f": "trom3_20_kieviet_64kb.mp3",
+     "t": "20: Dik bewijst, dat hij een goede neus heeft",
+     "s": 786
+    },
+    {
+     "f": "trom3_21_kieviet_64kb.mp3",
+     "t": "21: Waarin een wreede daad verhinderd en het feestprogramma bekend gemaakt wordt",
+     "s": 875
+    },
+    {
+     "f": "trom3_22_kieviet_64kb.mp3",
+     "t": "22: Het Schuttersfeest",
+     "s": 905
+    },
+    {
+     "f": "trom3_23_kieviet_64kb.mp3",
+     "t": "23: Hoe Dik het heele dorp aan 't lachen maakte",
+     "s": 1549
+    },
+    {
+     "f": "trom3_24_kieviet_64kb.mp3",
+     "t": "24: Besluit",
+     "s": 501
+    }
+   ],
+   "premium": true,
+   "auto": true
+  },
+  {
+   "id": "lv-kinderen-klas-1201-librivox",
+   "kind": "audio",
+   "lang": "nl",
+   "bands": [
+    "6-12"
+   ],
+   "title": "Kinderen uit m'n Klas",
+   "author": "Paulina Jacoba Cohen-de Vries",
+   "minutes": 265,
+   "license": "public-domain",
+   "source": "LibriVox · archive.org",
+   "page": "https://archive.org/details/kinderen_klas_1201_librivox",
+   "base": "https://archive.org/download/kinderen_klas_1201_librivox/",
+   "tracks": [
+    {
+     "f": "kinderen_00_cohendevries_64kb.mp3",
+     "t": "00 Voorwoord",
+     "s": 100
+    },
+    {
+     "f": "kinderen_01_cohendevries_64kb.mp3",
+     "t": "01 Chris",
+     "s": 784
+    },
+    {
+     "f": "kinderen_02_cohendevries_64kb.mp3",
+     "t": "02 Liesbeth",
+     "s": 903
+    },
+    {
+     "f": "kinderen_03_cohendevries_64kb.mp3",
+     "t": "03 Piet",
+     "s": 788
+    },
+    {
+     "f": "kinderen_04_cohendevries_64kb.mp3",
+     "t": "04 Elsje",
+     "s": 1153
+    },
+    {
+     "f": "kinderen_05_cohendevries_64kb.mp3",
+     "t": "05 Arie Bombarie",
+     "s": 1010
+    },
+    {
+     "f": "kinderen_06_cohendevries_64kb.mp3",
+     "t": "06 Mientje",
+     "s": 999
+    },
+    {
+     "f": "kinderen_07_cohendevries_64kb.mp3",
+     "t": "07 't Prinsje",
+     "s": 806
+    },
+    {
+     "f": "kinderen_08_cohendevries_64kb.mp3",
+     "t": "08 Trui",
+     "s": 959
+    },
+    {
+     "f": "kinderen_09_cohendevries_64kb.mp3",
+     "t": "09 Jopie",
+     "s": 817
+    },
+    {
+     "f": "kinderen_10_cohendevries_64kb.mp3",
+     "t": "10 De Meijertjes",
+     "s": 921
+    },
+    {
+     "f": "kinderen_11_cohendevries_64kb.mp3",
+     "t": "11 Steven",
+     "s": 878
+    },
+    {
+     "f": "kinderen_12_cohendevries_64kb.mp3",
+     "t": "12 Immetje",
+     "s": 966
+    },
+    {
+     "f": "kinderen_13_cohendevries_64kb.mp3",
+     "t": "13 Gaassie",
+     "s": 786
+    },
+    {
+     "f": "kinderen_14_cohendevries_64kb.mp3",
+     "t": "14 Juudje",
+     "s": 763
+    },
+    {
+     "f": "kinderen_15_cohendevries_64kb.mp3",
+     "t": "15 Jan",
+     "s": 733
+    },
+    {
+     "f": "kinderen_16_cohendevries_64kb.mp3",
+     "t": "16 Engelientje",
+     "s": 954
+    },
+    {
+     "f": "kinderen_17_cohendevries_64kb.mp3",
+     "t": "17 Jassie",
+     "s": 770
+    },
+    {
+     "f": "kinderen_18_cohendevries_64kb.mp3",
+     "t": "18 Wiekje",
+     "s": 789
+    }
+   ],
+   "premium": true,
+   "auto": true
+  },
+  {
+   "id": "lv-fables-de-la-fontaine-07-jl-librivox",
+   "kind": "audio",
+   "lang": "fr",
+   "bands": [
+    "6-12"
+   ],
+   "title": "Fables de La Fontaine, livre 7",
+   "author": "Jean de La Fontaine",
+   "minutes": 62,
+   "license": "public-domain",
+   "source": "LibriVox · archive.org",
+   "page": "https://archive.org/details/fables_de_la_fontaine_07_jl_librivox",
+   "base": "https://archive.org/download/fables_de_la_fontaine_07_jl_librivox/",
+   "tracks": [
+    {
+     "f": "fables07_00_lafontaine_64kb.mp3",
+     "t": "00 - A Madame de Montespan",
+     "s": 169
+    },
+    {
+     "f": "fables07_01_lafontaine_64kb.mp3",
+     "t": "01 - Les Animaux malades de la Peste",
+     "s": 270
+    },
+    {
+     "f": "fables07_02_lafontaine_64kb.mp3",
+     "t": "02 - Le Mal Marie",
+     "s": 197
+    },
+    {
+     "f": "fables07_03_lafontaine_64kb.mp3",
+     "t": "03 - Le Rat qui sÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂest retire du m",
+     "s": 149
+    },
+    {
+     "f": "fables07_04_lafontaine_64kb.mp3",
+     "t": "04 - Le Heron",
+     "s": 157
+    },
+    {
+     "f": "fables07_05_lafontaine_64kb.mp3",
+     "t": "05 - La Fille",
+     "s": 179
+    },
+    {
+     "f": "fables07_06_lafontaine_64kb.mp3",
+     "t": "06 - Les Souhaits",
+     "s": 236
+    },
+    {
+     "f": "fables07_07_lafontaine_64kb.mp3",
+     "t": "07 - La Cour du lion",
+     "s": 154
+    },
+    {
+     "f": "fables07_08_lafontaine_64kb.mp3",
+     "t": "08 - Les Vautours et les Pigeons",
+     "s": 182
+    },
+    {
+     "f": "fables07_09_lafontaine_64kb.mp3",
+     "t": "09 - Le Coche et la Mouche",
+     "s": 138
+    },
+    {
+     "f": "fables07_10_lafontaine_64kb.mp3",
+     "t": "10 - La Laitiere et le pot au lait",
+     "s": 178
+    },
+    {
+     "f": "fables07_11_lafontaine_64kb.mp3",
+     "t": "11 - Le Cure et le mort",
+     "s": 145
+    },
+    {
+     "f": "fables07_12_lafontaine_64kb.mp3",
+     "t": "12 - LÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂHomme qui court apres la f",
+     "s": 344
+    },
+    {
+     "f": "fables07_13_lafontaine_64kb.mp3",
+     "t": "13 - Les Deux Coqs",
+     "s": 141
+    },
+    {
+     "f": "fables07_14_lafontaine_64kb.mp3",
+     "t": "14 - LÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂIngratitude et lÃÂÃÂÃ",
+     "s": 212
+    },
+    {
+     "f": "fables07_15_lafontaine_64kb.mp3",
+     "t": "15 - Les Devineresses",
+     "s": 207
+    },
+    {
+     "f": "fables07_16_lafontaine_64kb.mp3",
+     "t": "16 - Le Chat, la Belette et le petit Lapin",
+     "s": 212
+    },
+    {
+     "f": "fables07_17_lafontaine_64kb.mp3",
+     "t": "17 - La Tete et la Queue du serpent",
+     "s": 135
+    },
+    {
+     "f": "fables07_18_lafontaine_64kb.mp3",
+     "t": "18 - Un Animal dans la Lune",
+     "s": 305
+    }
+   ],
+   "premium": true,
+   "auto": true
+  },
+  {
+   "id": "lv-heidi-cs-201101-librivox",
+   "kind": "audio",
+   "lang": "fr",
+   "bands": [
+    "6-12"
+   ],
+   "title": "Heidi, une histoire pour les enfants et pour ceux qui les aiment",
+   "author": "Johanna Spyri",
+   "minutes": 354,
+   "license": "public-domain",
+   "source": "LibriVox · archive.org",
+   "page": "https://archive.org/details/heidi_cs_201101_librivox",
+   "base": "https://archive.org/download/heidi_cs_201101_librivox/",
+   "tracks": [
+    {
+     "f": "heidi_01_spyri_64kb.mp3",
+     "t": "01 - En route pour l'alpe",
+     "s": 1553
+    },
+    {
+     "f": "heidi_02_spyri_64kb.mp3",
+     "t": "02 - Chez le grand-père",
+     "s": 963
+    },
+    {
+     "f": "heidi_03_spyri_64kb.mp3",
+     "t": "03 - Sur l'alpage",
+     "s": 1677
+    },
+    {
+     "f": "heidi_04_spyri_64kb.mp3",
+     "t": "04 - Chez la grand-mère",
+     "s": 1791
+    },
+    {
+     "f": "heidi_05_spyri_64kb.mp3",
+     "t": "05 - Deux visites, dont l'une a des conséquences",
+     "s": 1495
+    },
+    {
+     "f": "heidi_06_spyri_64kb.mp3",
+     "t": "06 - Nouveau chapitre et choses nouvelles",
+     "s": 1105
+    },
+    {
+     "f": "heidi_07_spyri_64kb.mp3",
+     "t": "07 - Melle Rottenmeier passe une journée agitée",
+     "s": 2005
+    },
+    {
+     "f": "heidi_08_spyri_64kb.mp3",
+     "t": "08 - Il y a de l'agitation dans la maison Sesemann",
+     "s": 1574
+    },
+    {
+     "f": "heidi_09_spyri_64kb.mp3",
+     "t": "09 - Le maître de la maison apprend toutes sortes de choses surprenantes",
+     "s": 876
+    },
+    {
+     "f": "heidi_10_spyri_64kb.mp3",
+     "t": "10 - Une grand-maman",
+     "s": 1326
+    },
+    {
+     "f": "heidi_11_spyri_64kb.mp3",
+     "t": "11 - Heidi gagne d'un côté et perd de l'autre",
+     "s": 733
+    },
+    {
+     "f": "heidi_12_spyri_64kb.mp3",
+     "t": "12 - Il y a des revenants dans la maison Sesemann",
+     "s": 1698
+    },
+    {
+     "f": "heidi_13_spyri_64kb.mp3",
+     "t": "13 - Le Samedi soir à l'alpe",
+     "s": 2409
+    },
+    {
+     "f": "heidi_14_spyri_64kb.mp3",
+     "t": "14 - Le Dimanche, quand les cloches sonnent",
+     "s": 2065
+    }
+   ],
+   "premium": true,
+   "auto": true
+  },
+  {
+   "id": "lv-aesop-fables-volume-ten-librivox",
+   "kind": "audio",
+   "lang": "en",
+   "bands": [
+    "6-12"
+   ],
+   "title": "Aesop's Fables, Volume 10 (Fables 226-250)",
+   "author": "Aesop",
+   "minutes": 33,
+   "license": "public-domain",
+   "source": "LibriVox · archive.org",
+   "page": "https://archive.org/details/aesop_fables_volume_ten_librivox",
+   "base": "https://archive.org/download/aesop_fables_volume_ten_librivox/",
+   "tracks": [
+    {
+     "f": "fables_10_01_aesop_64kb.mp3",
+     "t": "The Weasel and the Man",
+     "s": 62
+    },
+    {
+     "f": "fables_10_02_aesop_64kb.mp3",
+     "t": "The Ploughman, The Ass, And The Ox",
+     "s": 72
+    },
+    {
+     "f": "fables_10_03_aesop_64kb.mp3",
+     "t": "Demades and His Fable",
+     "s": 90
+    },
+    {
+     "f": "fables_10_04_aesop_64kb.mp3",
+     "t": "The Monkey and The Dolphin",
+     "s": 97
+    },
+    {
+     "f": "fables_10_05_aesop_64kb.mp3",
+     "t": "The Crow and the Snake",
+     "s": 52
+    },
+    {
+     "f": "fables_10_06_aesop_64kb.mp3",
+     "t": "The Dogs and the Fox",
+     "s": 55
+    },
+    {
+     "f": "fables_10_07_aesop_64kb.mp3",
+     "t": "The Nightingale and the Hawk",
+     "s": 74
+    },
+    {
+     "f": "fables_10_08_aesop_64kb.mp3",
+     "t": "The Rose and the Amaranth",
+     "s": 63
+    },
+    {
+     "f": "fables_10_09_aesop_64kb.mp3",
+     "t": "The Man, the Horse, the Ox, and the Dog",
+     "s": 117
+    },
+    {
+     "f": "fables_10_10_aesop_64kb.mp3",
+     "t": "The Wolves, the Sheep, and the Ram",
+     "s": 59
+    },
+    {
+     "f": "fables_10_11_aesop_64kb.mp3",
+     "t": "The Swan",
+     "s": 75
+    },
+    {
+     "f": "fables_10_12_aesop_64kb.mp3",
+     "t": "The Snake and Jupiter",
+     "s": 54
+    },
+    {
+     "f": "fables_10_13_aesop_64kb.mp3",
+     "t": "The Wolf and His Shadow",
+     "s": 62
+    },
+    {
+     "f": "fables_10_14_aesop_64kb.mp3",
+     "t": "The Ploughman and the Wolf",
+     "s": 68
+    },
+    {
+     "f": "fables_10_15_aesop_64kb.mp3",
+     "t": "Mercury and the Man Bitten by an Ant",
+     "s": 74
+    },
+    {
+     "f": "fables_10_16_aesop_64kb.mp3",
+     "t": "The Wily Lion",
+     "s": 104
+    },
+    {
+     "f": "fables_10_17_aesop_64kb.mp3",
+     "t": "The Parrot and the Cat",
+     "s": 101
+    },
+    {
+     "f": "fables_10_18_aesop_64kb.mp3",
+     "t": "The Stag and the Lion",
+     "s": 48
+    },
+    {
+     "f": "fables_10_19_aesop_64kb.mp3",
+     "t": "The Imposter",
+     "s": 84
+    },
+    {
+     "f": "fables_10_20_aesop_64kb.mp3",
+     "t": "The Dogs and the Hides",
+     "s": 52
+    },
+    {
+     "f": "fables_10_21_aesop_64kb.mp3",
+     "t": "The Lion, the Fox, and the Ass",
+     "s": 97
+    },
+    {
+     "f": "fables_10_22_aesop_64kb.mp3",
+     "t": "The Fowler, the Partridge, and the Cock",
+     "s": 104
+    },
+    {
+     "f": "fables_10_23_aesop_64kb.mp3",
+     "t": "The Gnat and the Lion",
+     "s": 102
+    },
+    {
+     "f": "fables_10_24_aesop_64kb.mp3",
+     "t": "The Farmer and His Dogs",
+     "s": 77
+    },
+    {
+     "f": "fables_10_25_aesop_64kb.mp3",
+     "t": "The Eagle and the Fox",
+     "s": 127
+    }
+   ],
+   "premium": true,
+   "auto": true
+  },
+  {
+   "id": "lv-aesop-fables-volume-eleven-librivox",
+   "kind": "audio",
+   "lang": "en",
+   "bands": [
+    "6-12"
+   ],
+   "title": "Aesop's Fables, Volume 11 (Fables 251-275)",
+   "author": "Aesop",
+   "minutes": 36,
+   "license": "public-domain",
+   "source": "LibriVox · archive.org",
+   "page": "https://archive.org/details/aesop_fables_volume_eleven_librivox",
+   "base": "https://archive.org/download/aesop_fables_volume_eleven_librivox/",
+   "tracks": [
+    {
+     "f": "fables_11_01_aesop_64kb.mp3",
+     "t": "The Butcher and his Customers",
+     "s": 87
+    },
+    {
+     "f": "fables_11_02_aesop_64kb.mp3",
+     "t": "Hercules and Minerva",
+     "s": 90
+    },
+    {
+     "f": "fables_11_03_aesop_64kb.mp3",
+     "t": "The Fox Who Served A Lion",
+     "s": 60
+    },
+    {
+     "f": "fables_11_04_aesop_64kb.mp3",
+     "t": "The Quack Doctor",
+     "s": 100
+    },
+    {
+     "f": "fables_11_05_aesop_64kb.mp3",
+     "t": "The Lion, the Wolf and the Fox",
+     "s": 121
+    },
+    {
+     "f": "fables_11_06_aesop_64kb.mp3",
+     "t": "Hercules and Plutus",
+     "s": 80
+    },
+    {
+     "f": "fables_11_07_aesop_64kb.mp3",
+     "t": "The Fox and the Leopard",
+     "s": 53
+    },
+    {
+     "f": "fables_11_08_aesop_64kb.mp3",
+     "t": "The Fox and the Hedgehog",
+     "s": 94
+    },
+    {
+     "f": "fables_11_09_aesop_64kb.mp3",
+     "t": "The Crow and the Raven",
+     "s": 94
+    },
+    {
+     "f": "fables_11_10_aesop_64kb.mp3",
+     "t": "The Witch",
+     "s": 79
+    },
+    {
+     "f": "fables_11_11_aesop_64kb.mp3",
+     "t": "The Old Man and Death",
+     "s": 79
+    },
+    {
+     "f": "fables_11_12_aesop_64kb.mp3",
+     "t": "The Miser",
+     "s": 101
+    },
+    {
+     "f": "fables_11_13_aesop_64kb.mp3",
+     "t": "The Foxes and the River",
+     "s": 99
+    },
+    {
+     "f": "fables_11_14_aesop_64kb.mp3",
+     "t": "The Horse and the Stag",
+     "s": 95
+    },
+    {
+     "f": "fables_11_15_aesop_64kb.mp3",
+     "t": "The Fox and the Bramble",
+     "s": 62
+    },
+    {
+     "f": "fables_11_16_aesop_64kb.mp3",
+     "t": "The Fox and the Snake",
+     "s": 50
+    },
+    {
+     "f": "fables_11_17_aesop_64kb.mp3",
+     "t": "The Lion, the Fox and the Stag",
+     "s": 238
+    },
+    {
+     "f": "fables_11_18_aesop_64kb.mp3",
+     "t": "The Man Who Lost His Spade",
+     "s": 88
+    },
+    {
+     "f": "fables_11_19_aesop_64kb.mp3",
+     "t": "The Partridge and the Fowler",
+     "s": 67
+    },
+    {
+     "f": "fables_11_20_aesop_64kb.mp3",
+     "t": "The Runaway Slave",
+     "s": 57
+    },
+    {
+     "f": "fables_11_21_aesop_64kb.mp3",
+     "t": "The Hunter and the Woodman",
+     "s": 58
+    },
+    {
+     "f": "fables_11_22_aesop_64kb.mp3",
+     "t": "The Serpent and the Eagle",
+     "s": 83
+    },
+    {
+     "f": "fables_11_23_aesop_64kb.mp3",
+     "t": "The Rogue and the Oracle",
+     "s": 80
+    },
+    {
+     "f": "fables_11_24_aesop_64kb.mp3",
+     "t": "The Horse and the Ass",
+     "s": 78
+    },
+    {
+     "f": "fables_11_25_aesop_64kb.mp3",
+     "t": "The Dog Chasing a Wolf",
+     "s": 65
     }
    ],
    "premium": true,
