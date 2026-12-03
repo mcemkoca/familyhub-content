@@ -48,207 +48,235 @@ th { font-weight: 700; color: var(--muted); font-size: .8rem; letter-spacing: .0
   <div class="wrap">
     <div class="eyebrow">Nidova · Android</div>
     <h1>Gizlilik Politikası</h1>
-    <div class="meta">Yürürlük tarihi: 13 Kasım 2026 · Sürüm 4.2.2</div>
+    <div class="meta">Yürürlük tarihi: 3 Aralık 2026 · Sürüm 5.1.1</div>
   </div>
 </header>
 
 <main>
   <div class="wrap">
-    <nav class="lang" aria-label="Dil"><a href="#tr">Türkçe</a><a href="#en">English</a></nav>
+    <nav class="lang" aria-label="Dil / Language"><a href="#tr">Türkçe</a><a href="#en">English</a></nav>
 
     <div class="glance" id="tr">
       <h2>Kısaca</h2>
       <ul>
-        <li>Hesap, sunucu, reklam ve takip yok.</li>
-        <li>Ailenizin bilgileri yalnızca kendi telefonlarınızda saklanır.</li>
-        <li>Telefonlar arasında eşitleme uçtan uca şifrelidir; geliştirici verilerinizi göremez.</li>
-        <li>Tek istisna: QR kod tarayıcısı Google'ın bir bileşenidir ve Google'a teşhis verisi gönderebilir.</li>
+        <li>Hesap, reklam ve takip yok. Nidova'yı Dante Software (Belçika) geliştirir.</li>
+        <li>Ailenizin bilgileri kendi telefonlarınızda saklanır. Telefonlar arası eşitleme aile anahtarıyla uçtan uca şifrelidir; geliştirici içeriği göremez.</li>
+        <li>Evden uzakta eşitleme isteğe bağlıdır ve kapatılabilir (Ayarlar → Cihazlar → Uzaktayken eşitleme).</li>
+        <li>Çökme raporları şu an telefondan dışarı gönderilmez.</li>
+        <li>Asistan, harita önizlemesi ve QR tarayıcı gibi birkaç isteğe bağlı özellik, siz kullandığınızda üçüncü taraf bir hizmete bağlanır (aşağıda).</li>
       </ul>
     </div>
 
     <section>
       <h2>1. Hangi bilgileri işliyoruz?</h2>
-      <p>Uygulamaya sizin girdiğiniz aile bilgileri: üye adları ve rolleri, isteğe bağlı doğum tarihi, alerji ve sağlık notları, okul bilgisi, takvim etkinlikleri, görevler, alışveriş ve yemek listeleri, bütçe kayıtları, sohbet mesajları, hatıralar ve fotoğraflar, evraklar ve geri ödeme fişleri, profil fotoğrafları ve "hakkımda" bilgileri, hazine avları, Türkçe kartı ilerlemesi, kontrol listeleri.</p>
-      <p>Bu bilgiler telefonunuzdaki uygulama veritabanında durur. Geliştirici bu bilgileri toplamaz, görmez ve kimseyle paylaşmaz.</p>
+      <p>Uygulamaya sizin girdiğiniz aile bilgileri: üye adları ve rolleri, isteğe bağlı doğum tarihi, alerji ve sağlık notları, okul bilgisi, takvim etkinlikleri, görevler ve rutinler, alışveriş ve yemek listeleri, bütçe ve fatura kayıtları, sohbet mesajları, sesli mesajlar ve sesli hikâyeler, hatıralar, fotoğraflar ve videolar, evraklar, profil bilgileri, oyun ve öğrenme ilerlemesi.</p>
+      <p>Bu bilgiler telefondaki uygulama veritabanında durur. Geliştirici bu bilgileri toplamaz, görmez ve kimseyle paylaşmaz.</p>
     </section>
 
     <section>
       <h2>2. Telefonlar arası eşitleme</h2>
       <ul>
-        <li>Aile telefonları QR kod ya da 6 haneli kodla eşleşir ve aynı Wi-Fi ağında doğrudan birbirine bağlanır.</li>
-        <li>Aktarılan her şey aile anahtarıyla AES-256-GCM kullanılarak şifrelenir. Anahtar yalnızca eşleşen telefonlarda bulunur.</li>
-        <li>İsteğe bağlı "evden uzakta eşitleme" açılırsa şifreli paket ailenin kendi bilgisayarındaki bir sunucuda saklanır. O sunucu da içeriği okuyamaz.</li>
+        <li>Aile telefonları QR kod ya da 6 haneli kodla eşleşir. Aynı Wi-Fi ağındayken doğrudan birbirine bağlanır.</li>
+        <li>Aktarılan her şey aile anahtarıyla AES-256-GCM kullanılarak şifrelenir. Anahtar yalnızca eşleşen telefonlarda bulunur ve Android'in güvenli anahtar deposunda korunur.</li>
+        <li><strong>Evden uzakta eşitleme</strong> açıkken şifreli aile paketi şu yollardan biriyle taşınır:
+          <ul>
+            <li>Ailenin kendi kurduğu bir eşitleme sunucusu. Saklama kuralları o sunucuyu işletene aittir.</li>
+            <li>Kullanıcının kendi Google Drive hesabındaki gizli uygulama klasörü. Bunu kullanıcı açar; Google yalnızca şifreli veriyi görür.</li>
+            <li>Nidova'nın ortak eşitleme sunucusu (Cloudflare). Bu sunucu şu an etkin değildir. Etkinleştirilirse bu sayfa önceden güncellenir.</li>
+          </ul>
+          Üç yolda da sunucu yalnızca şifreli paketi saklar ve içeriği okuyamaz.</li>
+        <li>Ayarlar → Cihazlar → <strong>Uzaktayken eşitleme</strong> kapatılırsa bu telefon hiçbir sunucuyu kullanmaz ve yalnızca aynı Wi-Fi'deki telefonlarla eşitlenir.</li>
       </ul>
     </section>
 
     <section>
-      <h2>3. Fotoğraflar</h2>
-      <p>Fotoğrafları Android'in fotoğraf seçicisiyle siz seçersiniz; uygulama galerinizin tamamına erişmez. Seçilen fotoğraf küçültülür ve konum dahil tüm EXIF bilgisi silinerek kaydedilir.</p>
+      <h2>3. Uygulama içi aramalar ve mesajlar</h2>
+      <p>Sesli ve görüntülü aramalar ile doğrudan mesajlar yalnızca aynı Wi-Fi ağındaki aile telefonları arasında kurulur. Görüşme WebRTC (DTLS-SRTP) ile şifrelidir, sinyal mesajları aile anahtarıyla mühürlüdür. Bu sürümde aramalar hiçbir sunucudan geçmez ve kaydedilmez.</p>
     </section>
 
     <section>
-      <h2>Kadın sağlığı</h2>
-      <p>Kadın sağlığı bölümü (döngü, belirtiler, hamilelik/emzirme/menopoz kayıtları, hatırlatmalar) yalnızca onu kullanan kişinin telefonunda, ayrı bir veritabanında durur. Aile telefonlarıyla eşitlenmez, aile yedeğine ve Android bulut yedeğine girmez; parmak izi/ekran kilidi ya da özel bir PIN ile açılır. Kişi isterse yalnızca seçtiği kısa bir durum (ör. "Bugün yorgunum") aileyle paylaşılır. Tahminler tıbbi tavsiye değildir.</p>
-    </section>
-    <section>
-      <h2>Giriş ve hesaplar</h2>
-      <p>Her aile üyesi isterse PIN, şifre ya da (çocuklar için) resimli şifre koyabilir. Hesaplar bir sunucuda değil, aile telefonlarında durur. PIN ya da şifrenin kendisi hiçbir yerde saklanmaz; yalnızca tuzlanmış ve yavaşlatılmış (PBKDF2) bir özeti saklanır ve aynı kişinin diğer aile telefonlarında da girebilmesi için uçtan uca şifreli olarak eşitlenir. Bu özetler aile yedeğine ve bulut yedeğine girmez. Parmak izi yalnızca Android'in kendi kilidiyle doğrulanır; parmak izi verisi uygulamaya hiç gelmez. Aile kurtarma kodu da yalnızca özet olarak saklanır. "Verilerimi indir" ile kişi kendi bilgilerini bir dosya olarak alabilir.</p>
-    </section>
-    <section>
-      <h2>Güvenlik</h2>
-      <p>Aile eşitleme anahtarı telefonun güvenli anahtar deposunda (Android Keystore) korunur. Ebeveyn PIN'i, kişisel girişler ve Sağlığım PIN'i yalnızca yavaşlatılmış özet olarak saklanır; 5 yanlış denemeden sonra bekleme süresi başlar ve ebeveynler tekrarlanan yanlış denemeleri aile geçmişinde görür (Sağlığım denemeleri hariç). Giriş, kurtarma kodu ve Sağlığım ekranlarının ekran görüntüsü alınamaz. Uygulama kilidi açıkken kilit ekranındaki bildirimler ve ana ekran aracı ayrıntı göstermez. Yedek dosyası bir şifreyle şifrelenebilir; şifre bizde değildir, unutulursa yedek açılamaz. Haftalık otomatik yedekler uygulamanın iç belleğinde durur.</p>
-    </section>
-    <section>
-      <h2>Satın almalar</h2>
-      <p>Aile mağazasındaki paketler ve Nidova Plus aboneliği Google Play üzerinden satılır; ödemeyi Google işler, biz kart ya da banka bilgisi görmeyiz. Satın alma kaydı (ürün, tarih, Google sipariş numarası) paketin bütün aile telefonlarında açılması için aile verisiyle birlikte uçtan uca şifreli eşitlenir ve aile yedeğine girer; bize gönderilmez. Abonelik Google Play'den iptal edilir.</p>
-    </section>
-    <section>
-      <h2>Sağlık, araç ve resmî işler paketleri</h2>
-      <p>Sağlık ve ilaç paketinde girdiğiniz ilaç planları, verilen dozlar ve sağlık kartı (kan grubu, alerjiler, doktor, ziekenfonds adı, acil kişi) aile verisinin parçasıdır: aile telefonlarında uçtan uca şifreli eşitlenir ve aile yedeğine girer, bize gönderilmez. Kimlik ya da sigorta numarası istenmez. Araç ve ev paketindeki araç/kazan bilgileri ve tarihler de aynı şekilde yalnızca ailede kalır. Vergi ve destekler paketindeki bilgiler resmî kaynaklardan derlenen genel bilgilerdir; uygulama sizin vergi ya da gelir bilgilerinizi istemez. Kurallar imzalı içerik güncellemesiyle gelir. Nidova tıbbi, hukuki ya da vergi danışmanlığı yapmaz.</p>
-    </section>
-    <section>
-      <h2>İçerik güncellemeleri</h2>
-      <p>Uygulama haftada bir, herkese açık bir adresten (GitHub Pages) imzalı içerik dosyaları indirir: Belçika hakları ve tutarları, tatil takvimi, dil kartları, öğrenme bağlantıları. Bu sırada uygulama hiçbir kişisel ya da aile bilgisi göndermez; her web sitesinde olduğu gibi barındırma hizmeti teknik bağlantı kayıtları (IP adresi gibi) tutabilir. Ayarlar → İçerik ve takvim'den kapatılabilir.</p>
-    </section>
-    <section>
-      <h2>Çökme raporları</h2>
-      <p>Uygulama beklenmedik şekilde kapanırsa (çökme) yalnızca teknik bilgiler kaydedilir: uygulama sürümü, Android sürümü, telefonun markası ve modeli, hatanın teknik kaydı ve zamanı. Hata mesajlarındaki rakamlar, e-posta adresleri ve tırnak içindeki metinler silinir; aile bilgisi, isimler, mesajlar, fotoğraflar ya da konum asla eklenmez. Bu kayıt bir sonraki açılışta arka planda geliştiricinin (Dante Software) Google hesabındaki rapor adresine gönderilir ve yalnızca hataları düzeltmek için kullanılır; en fazla 500 kayıt tutulur, kimseyle paylaşılmaz. Ayarlar → Hakkında → Çökme raporları ile kapatabilirsiniz.</p>
-    </section>
-    <section>
-      <h2>Öğren: dil okulu, kütüphane ve destek köşesi</h2>
-      <p>Dil alıştırmalarındaki ilerleme (hangi cümleyi ne zaman tekrar edeceğiniz) aile verisinin bir parçasıdır ve yalnızca aile telefonları arasında şifreli eşitlenir. Cümleleri ve masalları sesli okuma telefonun kendi metin okuma motoruyla yapılır. Konuşma alıştırmasında mikrofon düğmesine bastığınızda telefonun kendi ses tanıma uygulaması açılır (ör. Google); onun gizlilik kuralları geçerlidir, Nidova ses kaydetmez ve mikrofon izni istemez. Sesli kitaplar LibriVox'un kamu malı kayıtlarıdır ve dinlerken doğrudan archive.org'dan akış olarak çalınır; archive.org her web sitesi gibi teknik bağlantı kayıtları (IP adresi gibi) tutabilir, aile bilgisi gönderilmez. Görsel plan ve “önce–sonra” panosu yalnızca o telefonda saklanır.</p>
-    </section>
-    <section>
-      <h2>WhatsApp, Instagram ve Facebook'a paylaşma</h2>
-      <p>Nidova hiçbir sosyal ağa bağlanmaz, bu servislerde hesap açmaz. Bir paylaş düğmesine dokunduğunuzda Android'in paylaşım ekranı (ya da seçtiğiniz uygulama) paylaştığınız metin, takvim dosyası veya görselle açılır; siz orada göndermedikçe hiçbir şey gönderilmez. Kaydettiğiniz WhatsApp grup bağlantısı yalnızca telefonunuzda durur. Başka bir uygulamadan Nidova'ya paylaştığınız metin ya da fotoğraf yalnızca Hızlı ekle'yi veya yeni bir hatırayı doldurmak için okunur.</p>
-    </section>
-    <section>
-      <h2>4. Üçüncü taraf bileşenler</h2>
-      <div class="tbl">
-        <table>
-          <thead><tr><th>Bileşen</th><th>Ne için</th><th>Veri</th></tr></thead>
-          <tbody>
-            <tr><td>archive.org (Internet Archive)</td><td>Kütüphanede LibriVox sesli kitaplarını dinlemek</td><td>Yalnızca çal düğmesine bastığınızda ses dosyası archive.org'dan istenir; aile bilgisi gönderilmez. <a href="https://archive.org/about/terms" rel="noopener" target="_blank">archive.org koşulları</a></td></tr>
-            <tr><td>Google Play hizmetleri kod tarayıcısı (ML Kit)</td><td>Eşleştirme QR kodunu okumak</td><td>Google; cihaz ve uygulama bilgisi, performans ve hata ölçümleri gibi teşhis verilerini HTTPS ile toplayabilir, üçüncü taraflarla paylaşmaz. <a href="https://developers.google.com/ml-kit/android-data-disclosure" rel="noopener" target="_blank">Google'ın açıklaması</a></td></tr>
-            <tr><td>Google ML Kit metin tanıma ve çeviri</td><td>Mektup asistanı: fotoğraftaki yazıyı okumak ve Türkçeye çevirmek</td><td>Okuma ve çeviri telefonda yapılır; metin ve fotoğraf gönderilmez. Çeviri için dil paketi bir kez Google'dan indirilir. Google teşhis verisi toplayabilir (yukarıdaki açıklama).</td></tr>
-            <tr><td>Telefonun ses tanıma hizmeti</td><td>Hızlı ekle'de ve dil okulunda mikrofon düğmesi</td><td>Yalnızca siz düğmeye bastığınızda telefonunuzun kendi ses tanıma uygulaması açılır ve onun gizlilik kuralları geçerlidir. Nidova mikrofon izni istemez.</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    <section>
-      <h2>5. İzinler</h2>
+      <h2>4. İzinler ve ne için kullanıldıkları</h2>
       <ul>
-        <li><strong>Bildirimler ve tam zamanlı alarmlar:</strong> etkinlik, ilaç ve sabah özeti hatırlatmaları.</li>
-        <li><strong>Takvim (isteğe bağlı):</strong> telefon takvimlerinizi uygulamada göstermek ve aile etkinliklerini seçtiğiniz takvime yazmak.</li>
-        <li><strong>Ağ ve Wi-Fi durumu:</strong> aile telefonlarını evdeki ağda bulmak ve eşitlemek.</li>
+        <li><strong>Bildirimler ve tam zamanlı alarmlar:</strong> Hatırlatmalar, namaz vakitleri ve gelen aramalar için.</li>
+        <li><strong>Takvim (isteğe bağlı):</strong> Aile etkinliklerini telefon takvimine yazmak ya da oradan almak için.</li>
+        <li><strong>Mikrofon:</strong> Yalnızca siz başlattığınızda; sesli mesaj, sesli hikâye ve arama için.</li>
+        <li><strong>Kamera:</strong> Yalnızca siz başlattığınızda; belge tarama, fotoğraf, video ve görüntülü arama için.</li>
+        <li><strong>Konum:</strong> Yalnızca Acil durum (SOS) düğmesine bastığınızda bir kez alınır ve aileye şifreli gönderilir. Arka planda konum kullanılmaz.</li>
+        <li><strong>Ağ ve Wi-Fi durumu:</strong> Evdeki aile telefonlarını bulmak için.</li>
       </ul>
+      <p>Fotoğrafları Android'in fotoğraf seçicisiyle siz seçersiniz. Seçilen fotoğraf, konum dahil EXIF bilgisi silinerek kaydedilir.</p>
     </section>
 
     <section>
-      <h2>6. Çocuklar</h2>
-      <p>Nidova ebeveynler içindir. Çocuk profillerini ebeveynler oluşturur ve yönetir; çocuk modunda ayarlar ve ebeveyn bölümleri kapalıdır ve ebeveyn profilleri PIN ile korunabilir. Çocuklara ait bilgiler de yalnızca aile telefonlarında durur, reklam veya analiz için kullanılmaz.</p>
+      <h2>5. Kadın sağlığı</h2>
+      <p>Kadın sağlığı bölümündeki kayıtlar yalnızca onu kullanan kişinin telefonunda, ayrı bir veritabanında durur. Bu kayıtlar aile telefonlarıyla eşitlenmez, aile yedeğine ve Android bulut yedeğine girmez. Bölüm parmak izi, ekran kilidi ya da özel bir PIN ile açılır. Tahminler tıbbi tavsiye değildir.</p>
     </section>
 
     <section>
-      <h2>7. Yedekler, saklama ve silme</h2>
+      <h2>6. Giriş ve güvenlik</h2>
+      <p>Hesaplar bir sunucuda değil, aile telefonlarında durur. PIN ve şifreler yalnızca tuzlanmış ve yavaşlatılmış (PBKDF2) özet olarak saklanır. Parmak izi Android'in kendi kilidiyle doğrulanır; parmak izi verisi uygulamaya hiç gelmez. Giriş, kurtarma kodu ve kadın sağlığı ekranlarının ekran görüntüsü alınamaz. Uygulama kilidi açıkken kilit ekranındaki bildirimler ve ana ekran araçları aile bilgisi göstermez.</p>
+    </section>
+
+    <section>
+      <h2>7. Çökme raporları</h2>
+      <p>Uygulama beklenmedik şekilde kapanırsa telefonda yalnızca teknik bir kayıt tutulur: uygulama ve Android sürümü, telefonun markası ve modeli, hatanın teknik kaydı ve zamanı. Hata mesajlarındaki rakamlar, e-posta adresleri ve tırnak içindeki metinler silinir. Aile bilgisi, isimler, mesajlar, fotoğraflar ve konum hiçbir zaman eklenmez. Telefonda en fazla 500 kayıt tutulur.</p>
+      <p><strong>Şu an bu kayıtlar telefondan gönderilmez</strong>, çünkü geliştiricinin rapor adresi etkin değildir. İleride bir rapor adresi (geliştiricinin kendi hizmeti; üçüncü taraf analiz şirketi değil) etkinleştirilirse, bu sayfa önceden güncellenir. O zaman kayıtlar yalnızca hataları düzeltmek için gönderilir. Bu özellik varsayılan olarak açıktır; Ayarlar → Hakkında → <strong>Çökme raporları</strong> ile kapatabilirsiniz.</p>
+    </section>
+
+    <section>
+      <h2>8. Üçüncü taraf hizmetler (yalnızca kullandığınızda)</h2>
+      <div class="tbl"><table>
+        <tr><th>Hizmet</th><th>Ne zaman</th><th>Giden veri</th></tr>
+        <tr><td>Groq (yapay zekâ asistanı)</td><td>Asistana kendi Groq API anahtarınızı girip soru sorduğunuzda</td><td>Yazdığınız soru. Anahtar yalnızca bu telefonda durur ve yedeklere girmez. Anahtar girilmezse asistan internete bağlanmaz.</td></tr>
+        <tr><td>OpenStreetMap</td><td>Sohbette bir adresin harita önizlemesi gösterildiğinde</td><td>O adresin bulunduğu harita karesi (sizin konumunuz değil). Sohbet ayarlarındaki "harita önizlemesi" ile kapatılabilir.</td></tr>
+        <tr><td>Google Drive</td><td>Drive eşitlemesini açtığınızda</td><td>Yalnızca şifreli aile paketi, kendi Drive hesabınızın gizli uygulama klasörüne</td></tr>
+        <tr><td>Google Play Faturalandırma</td><td>Bir paket ya da abonelik aldığınızda</td><td>Ödemeyi Google işler. Kart bilgisi bize gelmez.</td></tr>
+        <tr><td>Google QR tarayıcı (Code Scanner), ML Kit</td><td>Eşleştirme QR'ı, belge tarama ve metin tanıma</td><td>Tarama ve tanıma telefonda yapılır. Google bileşenleri Google'a teknik teşhis verisi gönderebilir.</td></tr>
+        <tr><td>Telefonun ses tanıma uygulaması</td><td>Hızlı ekle'de mikrofona dokunduğunuzda</td><td>Konuşmanızı telefonun kendi ses tanıma hizmeti işler; onun gizlilik kuralları geçerlidir.</td></tr>
+        <tr><td>GitHub Pages (içerik güncellemeleri)</td><td>Haftalık</td><td>Kişisel bilgi gönderilmez. Barındırma hizmeti, her web sitesinde olduğu gibi IP adresi gibi teknik bağlantı kayıtları tutabilir.</td></tr>
+        <tr><td>archive.org (LibriVox sesli kitapları)</td><td>Bir sesli kitabı çaldığınızda</td><td>Yalnızca ses dosyası istenir; aile bilgisi gönderilmez.</td></tr>
+      </table></div>
+    </section>
+
+    <section>
+      <h2>9. Satın almalar</h2>
+      <p>Paketler ve Nidova Plus aboneliği Google Play üzerinden satılır. Satın alma kaydı (ürün, tarih, Google sipariş numarası), paketin bütün aile telefonlarında açılması için aile verisiyle birlikte şifreli eşitlenir. Bu kayıt bize gönderilmez.</p>
+    </section>
+
+    <section>
+      <h2>10. Saklama, silme ve yedekler</h2>
       <ul>
-        <li>Haftalık otomatik yedekler telefonun uygulama klasöründe tutulur; son 4 yedek saklanır. Elle aldığınız yedek dosyasını nereye kaydedeceğinizi siz seçersiniz. Ebeveyn PIN'i yedeklere yazılmaz.</li>
-        <li>Tek tek kayıtları uygulamada silebilirsiniz; silme işlemi eşleşen telefonlara da iletilir.</li>
-        <li>Uygulamayı kaldırmak, o telefondaki tüm Nidova verilerini ve otomatik yedekleri siler. Hesap olmadığı için silinecek sunucu verisi yoktur.</li>
+        <li><strong>Telefonda:</strong> Bilgiler siz silene kadar kalır. Tek tek kayıtları uygulamada silebilirsiniz; silme eşleşmiş telefonlara da ulaşır. Uygulamayı kaldırmak, o telefondaki bütün Nidova verilerini ve otomatik yedekleri siler.</li>
+        <li><strong>Aileden ayrılma:</strong> Telefon aile anahtarını ve eşleşmiş cihaz listesini siler, eşitleme durur. O telefondaki kayıtlar silinmez; uygulamayı kaldırarak silebilirsiniz. Diğer aile telefonlarındaki kayıtlar onlarda kalır.</li>
+        <li><strong>Hesap silme:</strong> Nidova'da sunucu hesabı yoktur. Bu yüzden sunucuda silinecek bir hesap da yoktur.</li>
+        <li><strong>Eşitleme sunucusu:</strong> Nidova'nın ortak sunucusu etkinleştirilirse, şifreli aile paketi son güncellemeden 400 gün sonra kendiliğinden silinir. Bir üyenin aileden ayrılması sunucudaki paketi silmez, çünkü paket ailenin diğer telefonlarınca kullanılmaya devam eder. Ailenin kendi sunucusunda saklama süresini o sunucuyu işleten belirler.</li>
+        <li><strong>Google Drive:</strong> Şifreli paket, kendi Drive hesabınızın gizli uygulama klasöründe kalır. Google Drive ayarlarından "Gizli uygulama verilerini sil" ile ya da Google hesabınızdan Nidova'nın erişimini kaldırarak silebilirsiniz.</li>
+        <li><strong>Yedekler:</strong> Haftalık otomatik yedekler telefonda uygulamanın klasöründe tutulur; son 4 yedek saklanır. Elle aldığınız yedeğin yerini siz seçersiniz; isterseniz şifreyle korunur. Android'in bulut yedeğine şunlar girmez: aile anahtarı, oturum, kadın sağlığı verileri ve asistan anahtarı.</li>
       </ul>
+      <p>Silme ya da bilgi talepleriniz için bize yazabilirsiniz. Sunucumuzda kişisel veri tutmadığımız için talebinizi çoğunlukla uygulama içindeki adımlarla birlikte yanıtlarız.</p>
     </section>
 
     <section>
-      <h2>8. Değişiklikler ve iletişim</h2>
-      <p>Bu politika değişirse yeni sürümü bu sayfada yayımlarız ve yürürlük tarihini güncelleriz.</p>
-      <p>Sorularınız için: <span class="contact">mcemkoca0@gmail.com</span></p>
+      <h2>11. Çocuklar</h2>
+      <p>Nidova ebeveynler içindir. Çocuk profillerini ebeveynler oluşturur ve yönetir. Çocuk modunda ayarlar ve ebeveyn bölümleri gizlenir. Çocukların bilgileri de yalnızca aile telefonlarında durur; reklam ya da analiz için kullanılmaz.</p>
+    </section>
+
+    <section>
+      <h2>12. Değişiklikler ve iletişim</h2>
+      <p>Bu politika değişirse yeni sürüm bu sayfada yeni bir yürürlük tarihiyle yayımlanır. Sorular ve talepler için: <span class="contact">mcemkoca0@gmail.com</span></p>
     </section>
 
     <hr>
 
     <div class="glance" id="en">
-      <h2>Privacy Policy (English)</h2>
+      <h2>Privacy Policy — at a glance</h2>
+      <p class="muted">Effective 3 December 2026 · Version 5.1.1</p>
       <ul>
-        <li>No accounts, servers, ads or tracking.</li>
-        <li>Your family's information is stored only on your own phones.</li>
-        <li>Sync between phones is end-to-end encrypted; the developer cannot see your data.</li>
-        <li>One exception: the QR code scanner is a Google component and may send diagnostic data to Google.</li>
+        <li>No accounts, no ads, no tracking. Nidova is made by Dante Software (Belgium).</li>
+        <li>Your family's information is stored on your own phones. Sync between phones is end-to-end encrypted with the family key; the developer cannot see the content.</li>
+        <li>Sync away from home is optional and can be switched off (Settings → Devices → Sync away from home).</li>
+        <li>Crash reports are currently not sent off the phone.</li>
+        <li>A few optional features (assistant, map preview, QR scanner) connect to a third-party service when you use them (see below).</li>
       </ul>
     </div>
 
     <section>
-      <h2>What we process</h2>
-      <p>The family information you enter (member names and roles, optional birthdays, allergy and health notes, school, calendar events, tasks, shopping and meal lists, budget entries, chat messages, memories and photos, documents and refund receipts, profile photos and "about me" details, treasure hunts, Turkish card progress, checklists) is stored in the app's database on your phone. The developer does not collect, see or share it.</p>
+      <h2>1. What we process</h2>
+      <p>Family information you enter: member names and roles, optional birth dates, allergy and health notes, school details, calendar events, tasks and routines, shopping and meal lists, budget and bill records, chat messages, voice messages and voice stories, memories, photos and videos, documents, profile details, game and learning progress.</p>
+      <p>This information stays in the app's database on the phone. The developer does not collect it, cannot see it and does not share it with anyone.</p>
     </section>
+
     <section>
-      <h2>Sync</h2>
-      <p>Phones pair with a QR or 6-digit code and connect directly on the same Wi-Fi network. Everything transferred is encrypted with AES-256-GCM using a family key that exists only on the paired phones. With optional remote sync, the encrypted package is stored on a server on the family's own computer, which cannot read it either.</p>
-    </section>
-    <section>
-      <h2>Photos</h2>
-      <p>You choose photos with the Android photo picker; the app has no access to your whole gallery. Photos are resized and all EXIF data, including location, is removed.</p>
-    </section>
-    <section>
-      <h2>Women's health</h2>
-      <p>The women's health section (cycle, symptoms, pregnancy/breastfeeding/menopause logs, reminders) is stored only on the phone of the person who uses it, in a separate database. It is not synced to family phones, not included in family backups or Android cloud backup, and is unlocked with fingerprint/screen lock or a private PIN. Only a short status the person chooses (e.g. "I'm tired today") is shared with the family. Estimates are not medical advice.</p>
-    </section>
-    <section>
-      <h2>Sign-in and accounts</h2>
-      <p>Each family member may set a PIN, a password or (for children) a picture password. Accounts live on the family's phones, not on a server. The PIN or password itself is never stored; only a salted, slow (PBKDF2) hash is kept and synced end-to-end encrypted so the same person can sign in on the family's other phones. These hashes are not included in family backups or cloud backup. Fingerprint checks are done by Android's own lock; no fingerprint data reaches the app. The family recovery code is also stored only as a hash. "Download my data" gives a person their own information as a file.</p>
-    </section>
-    <section>
-      <h2>Security</h2>
-      <p>The family sync key is protected by the phone's Android Keystore. The guardian PIN, personal sign-ins and the women's health PIN are stored only as slow hashes; after 5 wrong tries a waiting time starts, and parents see repeated wrong attempts in the family history (never for the women's health PIN). Sign-in, recovery code and women's health screens cannot be captured. With the app lock on, lock-screen notifications and the home-screen widget show no details. Backup files can be protected with a password; we never have it, and a forgotten password cannot be recovered. Weekly automatic backups are kept in the app's internal storage.</p>
-    </section>
-    <section>
-      <h2>Crash reports</h2>
-      <p>If the app closes unexpectedly, only technical data is recorded: app version, Android version, phone make and model, the technical error log and time. Digits, e-mail addresses and quoted text are removed from error messages; family data, names, messages, photos or location are never included. The record is sent in the background on the next start to the developer's (Dante Software) report address in its Google account and used only to fix bugs; at most 500 records are kept and nothing is shared. Turn it off in Settings → Hakkında → Çökme raporları.</p>
-    </section>
-    <section>
-      <h2>Learn: language school, library and support corner</h2>
-      <p>Language practice progress is family data and is only synced end-to-end encrypted between family phones. Read-aloud uses the phone's own text-to-speech. The speaking exercise opens the phone's own speech recognition app (e.g. Google) only when you tap the microphone; its privacy terms apply, Nidova records no audio and asks for no microphone permission. Audiobooks are public-domain LibriVox recordings streamed directly from archive.org when you press play; archive.org may keep technical connection logs (such as IP address); no family data is sent. The visual schedule and first–then board stay on that phone.</p>
-    </section>
-    <section>
-      <h2>Purchases</h2>
-      <p>Packages in the family store and the Nidova Plus subscription are sold through Google Play; Google processes the payment and we never see card or bank details. The purchase record (product, date, Google order number) is synced end-to-end encrypted with the family data so the package opens on every family phone, and it is part of the family backup; it is never sent to us. Subscriptions are cancelled in Google Play.</p>
-    </section>
-    <section>
-      <h2>Health, car and paperwork packages</h2>
-      <p>Medicine plans, doses given and the health card (blood group, allergies, doctor, health insurance fund name, emergency contact) entered in the Health package are family data: synced end-to-end encrypted between family phones and included in the family backup, never sent to us. No ID or insurance numbers are asked. Car and boiler details and dates in the Car and home package stay within the family the same way. The Taxes and support package shows general information compiled from official sources; the app does not ask for your tax or income details. Rules arrive through signed content updates. Nidova does not give medical, legal or tax advice.</p>
-    </section>
-    <section>
-      <h2>Content updates</h2>
-      <p>About once a week the app downloads signed content files (Belgian rights and amounts, holiday calendar, language cards, learning links) from a public address on GitHub Pages. No personal or family information is sent; like any website, the host may keep technical connection logs such as IP addresses. You can turn this off in Settings → Content and calendar.</p>
-    </section>
-    <section>
-      <h2>Sharing to WhatsApp, Instagram and Facebook</h2>
-      <p>Nidova does not connect to any social network and has no account with them. When you tap a share button, Android's share sheet (or the chosen app) opens with the text, calendar file or image you are sharing; nothing is sent until you send it there. A saved WhatsApp group link stays on your phone. Text or a photo you share into Nidova from another app is only read to fill in quick add or a new memory.</p>
-    </section>
-    <section>
-      <h2>Third-party components</h2>
+      <h2>2. Sync between phones</h2>
       <ul>
-        <li><strong>Google Play services code scanner (ML Kit)</strong>, used to read the pairing QR code. Google may collect diagnostic data such as device and app information and performance and error metrics over HTTPS and does not share it with third parties. <a href="https://developers.google.com/ml-kit/android-data-disclosure" rel="noopener" target="_blank">Google's disclosure</a></li>
-        <li><strong>Google ML Kit text recognition and translation</strong> for the letter assistant: reading and translating happen on the phone; the photo and text are not sent. The language pack is downloaded once from Google, which may collect diagnostic data as described above.</li>
-        <li><strong>Your phone's speech recognition</strong> opens only when you tap the microphone in Quick add; its own privacy terms apply. Nidova does not request the microphone permission.</li>
+        <li>Family phones pair with a QR code or a 6-digit code. On the same Wi-Fi network they connect directly.</li>
+        <li>Everything transferred is encrypted with the family key using AES-256-GCM. The key exists only on paired phones and is protected by the Android Keystore.</li>
+        <li>With <strong>sync away from home</strong> on, the encrypted family package travels in one of these ways:
+          <ul>
+            <li>A sync server set up by the family itself. Its retention is up to whoever runs it.</li>
+            <li>A hidden app folder in the user's own Google Drive. The user turns this on; Google only sees encrypted data.</li>
+            <li>Nidova's shared sync server (Cloudflare). This server is not active at the moment. If it is switched on, this page will be updated first.</li>
+          </ul>
+          In all three cases the server stores only the encrypted package and cannot read it.</li>
+        <li>If Settings → Devices → <strong>Sync away from home</strong> is off, this phone uses no server at all and syncs only with phones on the same Wi-Fi.</li>
       </ul>
     </section>
+
     <section>
-      <h2>Permissions</h2>
-      <p>Notifications and exact alarms for reminders; calendar (optional) to show and write family events; network and Wi-Fi state to find family phones at home.</p>
+      <h2>3. In-app calls and messages</h2>
+      <p>Voice and video calls and direct messages connect only between family phones on the same Wi-Fi network. Calls are encrypted with WebRTC (DTLS-SRTP), and signalling messages are sealed with the family key. In this version calls do not pass through any server and are not recorded.</p>
     </section>
+
     <section>
-      <h2>Children</h2>
-      <p>Nidova is meant for parents. Parents create and manage child profiles; in kid mode settings and parent sections are hidden and parent profiles can be protected with a PIN. Children's information also stays on the family's phones and is never used for advertising or analytics.</p>
+      <h2>4. Permissions and what they are for</h2>
+      <ul>
+        <li><strong>Notifications and exact alarms:</strong> For reminders, prayer times and incoming calls.</li>
+        <li><strong>Calendar (optional):</strong> To write family events to, or read them from, the phone calendar.</li>
+        <li><strong>Microphone:</strong> Only when you start it; for voice messages, voice stories and calls.</li>
+        <li><strong>Camera:</strong> Only when you start it; for document scanning, photos, videos and video calls.</li>
+        <li><strong>Location:</strong> Taken once, only when you press the emergency (SOS) button, and sent encrypted to your family. No background location.</li>
+        <li><strong>Network and Wi-Fi state:</strong> To find family phones at home.</li>
+      </ul>
+      <p>You pick photos with Android's photo picker. A chosen photo is saved with its EXIF data, including location, removed.</p>
     </section>
+
     <section>
-      <h2>Backups, retention and deletion</h2>
-      <p>Weekly automatic backups are kept in the app's folder on the phone (last 4). You choose where manual backups are saved. The parent PIN is never written to backups. You can delete individual records in the app, and deletions reach paired phones. Uninstalling removes all Nidova data and automatic backups from that phone. There is no server data to delete.</p>
+      <h2>5. Women's health</h2>
+      <p>Women's health records stay only on the phone of the person who uses them, in a separate database. They are not synced with family phones and are not included in family backups or Android cloud backup. The section opens with a fingerprint, screen lock or a private PIN. Predictions are not medical advice.</p>
     </section>
+
     <section>
-      <h2>Changes and contact</h2>
-      <p>If this policy changes, we will publish the new version on this page with a new effective date. Questions: <span class="contact">mcemkoca0@gmail.com</span></p>
+      <h2>6. Sign-in and security</h2>
+      <p>Accounts live on the family's phones, not on a server. PINs and passwords are stored only as salted, slowed-down (PBKDF2) hashes. Fingerprints are checked by Android's own lock; fingerprint data never reaches the app. Screenshots are blocked on the sign-in, recovery code and women's health screens. With the app lock on, lock-screen notifications and home-screen widgets show no family details.</p>
+    </section>
+
+    <section>
+      <h2>7. Crash reports</h2>
+      <p>If the app closes unexpectedly, only a technical record is kept on the phone: app and Android version, phone make and model, the technical error trace and the time. Digits, e-mail addresses and quoted text in error messages are removed. Family information, names, messages, photos and location are never included. At most 500 records are kept on the phone.</p>
+      <p><strong>These records are currently not sent from the phone</strong>, because the developer's report address is not active. If a report address is switched on in the future (the developer's own service, not a third-party analytics company), this page will be updated first. Records would then be sent only to fix errors. The feature is on by default; you can turn it off in Settings → About → <strong>Crash reports</strong>.</p>
+    </section>
+
+    <section>
+      <h2>8. Third-party services (only when you use them)</h2>
+      <div class="tbl"><table>
+        <tr><th>Service</th><th>When</th><th>What is sent</th></tr>
+        <tr><td>Groq (AI assistant)</td><td>When you enter your own Groq API key and ask the assistant something</td><td>The question you type. The key stays only on this phone and is excluded from backups. Without a key the assistant does not go online.</td></tr>
+        <tr><td>OpenStreetMap</td><td>When a map preview of an address is shown in chat</td><td>The map tile around that address (not your location). Can be turned off with "map previews" in the chat settings.</td></tr>
+        <tr><td>Google Drive</td><td>When you turn on Drive sync</td><td>Only the encrypted family package, in your own Drive's hidden app folder</td></tr>
+        <tr><td>Google Play Billing</td><td>When you buy a package or subscription</td><td>Google handles the payment. Card details never reach us.</td></tr>
+        <tr><td>Google Code Scanner, ML Kit</td><td>Pairing QR code, document scanning and text recognition</td><td>Scanning and recognition run on the phone. Google components may send technical diagnostics to Google.</td></tr>
+        <tr><td>Your phone's speech recognition</td><td>When you tap the microphone in Quick add</td><td>Your speech is handled by the phone's own speech service; its privacy terms apply.</td></tr>
+        <tr><td>GitHub Pages (content updates)</td><td>Weekly</td><td>No personal information is sent. Like any website, the host may keep technical connection logs such as IP addresses.</td></tr>
+        <tr><td>archive.org (LibriVox audiobooks)</td><td>When you play an audiobook</td><td>Only the audio file is requested; no family information is sent.</td></tr>
+      </table></div>
+    </section>
+
+    <section>
+      <h2>9. Purchases</h2>
+      <p>Packages and the Nidova Plus subscription are sold through Google Play. The purchase record (product, date, Google order number) is synced encrypted with the family data, so the package opens on all family phones. It is not sent to us.</p>
+    </section>
+
+    <section>
+      <h2>10. Retention, deletion and backups</h2>
+      <ul>
+        <li><strong>On the phone:</strong> Information stays until you delete it. You can delete individual records in the app; deletions reach paired phones too. Uninstalling removes all Nidova data and automatic backups from that phone.</li>
+        <li><strong>Leaving the family:</strong> The phone deletes the family key and the list of paired devices, and sync stops. Records on that phone are not deleted; uninstall the app to remove them. Records on other family phones stay there.</li>
+        <li><strong>Account deletion:</strong> Nidova has no server accounts, so there is no server account to delete.</li>
+        <li><strong>Sync server:</strong> If Nidova's shared server is switched on, the encrypted family package is deleted automatically 400 days after its last update. A member leaving the family does not delete the package on the server, because the family's other phones keep using it. On the family's own server, retention is set by whoever runs it.</li>
+        <li><strong>Google Drive:</strong> The encrypted package stays in your own Drive's hidden app folder. You can delete it with "Delete hidden app data" in the Google Drive settings, or by removing Nidova's access in your Google account.</li>
+        <li><strong>Backups:</strong> Weekly automatic backups are kept in the app's folder on the phone; the last 4 are kept. You choose where manual backups go, and they can be password-protected. The following are excluded from Android cloud backup: the family key, the session, women's health data and the assistant key.</li>
+      </ul>
+      <p>You can write to us about deletion or information requests. Because we keep no personal data on our servers, we usually answer with the steps to take in the app.</p>
+    </section>
+
+    <section>
+      <h2>11. Children</h2>
+      <p>Nidova is meant for parents. Parents create and manage child profiles. In kid mode, settings and parent sections are hidden. Children's information also stays only on the family's phones and is never used for advertising or analytics.</p>
+    </section>
+
+    <section>
+      <h2>12. Changes and contact</h2>
+      <p>If this policy changes, the new version will be published on this page with a new effective date. Questions and requests: <span class="contact">mcemkoca0@gmail.com</span></p>
     </section>
   </div>
 </main>
