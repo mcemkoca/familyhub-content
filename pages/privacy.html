@@ -82,7 +82,7 @@ th { font-weight: 700; color: var(--muted); font-size: .8rem; letter-spacing: .0
           <ul>
             <li>Ailenin kendi kurduğu bir eşitleme sunucusu. Saklama kuralları o sunucuyu işletene aittir.</li>
             <li>Kullanıcının kendi Google Drive hesabındaki gizli uygulama klasörü. Bunu kullanıcı açar; Google yalnızca şifreli veriyi görür.</li>
-            <li>Nidova'nın ortak eşitleme sunucusu (Cloudflare). Bu sunucu şu an etkin değildir. Etkinleştirilirse bu sayfa önceden güncellenir.</li>
+            <li>Nidova'nın ortak eşitleme sunucusu (Cloudflare Workers, 4 Aralık 2026'dan beri etkin). Ailenin kendi sunucusu ya da Drive seçilmemişse kullanılır. Sunucuya yalnızca şifreli aile paketi, rastgele bir kutu kimliği ve erişim anahtarının özeti gider. Cloudflare, her web hizmetinde olduğu gibi IP adresi gibi teknik bağlantı bilgilerini işleyebilir.</li>
           </ul>
           Üç yolda da sunucu yalnızca şifreli paketi saklar ve içeriği okuyamaz.</li>
         <li>Ayarlar → Cihazlar → <strong>Uzaktayken eşitleme</strong> kapatılırsa bu telefon hiçbir sunucuyu kullanmaz ve yalnızca aynı Wi-Fi'deki telefonlarla eşitlenir.</li>
@@ -139,7 +139,7 @@ th { font-weight: 700; color: var(--muted); font-size: .8rem; letter-spacing: .0
         <tr><td>Google QR tarayıcı (Code Scanner), ML Kit</td><td>Eşleştirme QR'ı, belge tarama ve metin tanıma</td><td>Tarama ve tanıma telefonda yapılır. Google bileşenleri Google'a teknik teşhis verisi gönderebilir.</td></tr>
         <tr><td>Telefonun ses tanıma uygulaması</td><td>Hızlı ekle'de mikrofona dokunduğunuzda</td><td>Konuşmanızı telefonun kendi ses tanıma hizmeti işler; onun gizlilik kuralları geçerlidir.</td></tr>
         <tr><td>GitHub Pages (içerik güncellemeleri)</td><td>Haftalık</td><td>Kişisel bilgi gönderilmez. Barındırma hizmeti, her web sitesinde olduğu gibi IP adresi gibi teknik bağlantı kayıtları tutabilir.</td></tr>
-        <tr><td>HadeethEnc.com (hadis kütüphanesi)</td><td>Günde en fazla bir kez, uygulama açıldığında (içerik güncellemesi ayarlarına uyar)</td><td>Kişisel bilgi gönderilmez; yalnızca hadis listeleri ve metinleri istenir. Sunucu, her web sitesinde olduğu gibi IP adresi gibi teknik bağlantı kayıtları tutabilir.</td></tr>
+        <tr><td>HadeethEnc.com (hadis kütüphanesi)</td><td>Günde en fazla bir kez, uygulama açıldığında; içerik güncellemesi ve "yalnız Wi-Fi" ayarlarına uyar. İstek doğrudan telefondan gider, Nidova sunucusundan geçmez.</td><td>Yalnızca dil kodu, konu ve hadis numarası istenir; aile bilgisi gönderilmez. HadeethEnc, her web sitesinde olduğu gibi IP adresinizi ve uygulamanın adını (FamilyHub) görebilir.</td></tr>
         <tr><td>archive.org (LibriVox sesli kitapları)</td><td>Bir sesli kitabı çaldığınızda</td><td>Yalnızca ses dosyası istenir; aile bilgisi gönderilmez.</td></tr>
       </table></div>
     </section>
@@ -155,7 +155,7 @@ th { font-weight: 700; color: var(--muted); font-size: .8rem; letter-spacing: .0
         <li><strong>Telefonda:</strong> Bilgiler siz silene kadar kalır. Tek tek kayıtları uygulamada silebilirsiniz; silme eşleşmiş telefonlara da ulaşır. Uygulamayı kaldırmak, o telefondaki bütün Nidova verilerini ve otomatik yedekleri siler.</li>
         <li><strong>Aileden ayrılma:</strong> Telefon aile anahtarını ve eşleşmiş cihaz listesini siler, eşitleme durur. O telefondaki kayıtlar silinmez; uygulamayı kaldırarak silebilirsiniz. Diğer aile telefonlarındaki kayıtlar onlarda kalır.</li>
         <li><strong>Hesap silme:</strong> Nidova'da sunucu hesabı yoktur. Bu yüzden sunucuda silinecek bir hesap da yoktur.</li>
-        <li><strong>Eşitleme sunucusu:</strong> Nidova'nın ortak sunucusu etkinleştirilirse, şifreli aile paketi son güncellemeden 180 gün sonra kendiliğinden silinir. Bir ebeveyn paketi istediği zaman Ayarlar → Cihazlar → "Sunucudaki kopyayı sil" ile hemen sildirebilir; telefonlardaki bilgiler kalır. Bir üyenin aileden ayrılması sunucudaki paketi silmez, çünkü paket ailenin diğer telefonlarınca kullanılmaya devam eder. Ailenin kendi sunucusu (Nidova'nın evde çalışan sunucu programı) aynı 180 gün kuralını ve aynı silme isteğini uygular; süreyi o sunucuyu işleten değiştirebilir.</li>
+        <li><strong>Eşitleme sunucusu:</strong> Nidova'nın ortak sunucusunda şifreli aile paketi son güncellemeden 180 gün sonra kendiliğinden silinir. Bir ebeveyn paketi istediği zaman Ayarlar → Cihazlar → "Sunucudaki kopyayı sil" ile hemen sildirebilir; telefonlardaki bilgiler kalır. Bir üyenin aileden ayrılması sunucudaki paketi silmez, çünkü paket ailenin diğer telefonlarınca kullanılmaya devam eder. Ailenin kendi sunucusu (Nidova'nın evde çalışan sunucu programı) aynı 180 gün kuralını ve aynı silme isteğini uygular; süreyi o sunucuyu işleten değiştirebilir.</li>
         <li><strong>Google Drive:</strong> Şifreli paket, kendi Drive hesabınızın gizli uygulama klasöründe kalır. Google Drive ayarlarından "Gizli uygulama verilerini sil" ile ya da Google hesabınızdan Nidova'nın erişimini kaldırarak silebilirsiniz.</li>
         <li><strong>Yedekler:</strong> Haftalık otomatik yedekler telefonda uygulamanın klasöründe tutulur; son 4 yedek saklanır. Elle aldığınız yedeğin yerini siz seçersiniz; isterseniz şifreyle korunur. Android'in bulut yedeğine şunlar girmez: aile anahtarı, oturum, kadın sağlığı verileri, günlük ve asistan anahtarı.</li>
       </ul>
@@ -201,7 +201,7 @@ th { font-weight: 700; color: var(--muted); font-size: .8rem; letter-spacing: .0
           <ul>
             <li>A sync server set up by the family itself. Its retention is up to whoever runs it.</li>
             <li>A hidden app folder in the user's own Google Drive. The user turns this on; Google only sees encrypted data.</li>
-            <li>Nidova's shared sync server (Cloudflare). This server is not active at the moment. If it is switched on, this page will be updated first.</li>
+            <li>Nidova's shared sync server (Cloudflare Workers, active since 4 December 2026). It is used when the family has not chosen its own server or Drive. Only the encrypted family package, a random box ID and a hash of the access key reach the server. Like any web service, Cloudflare may process technical connection data such as IP addresses.</li>
           </ul>
           In all three cases the server stores only the encrypted package and cannot read it.</li>
         <li>If Settings → Devices → <strong>Sync away from home</strong> is off, this phone uses no server at all and syncs only with phones on the same Wi-Fi.</li>
@@ -258,7 +258,7 @@ th { font-weight: 700; color: var(--muted); font-size: .8rem; letter-spacing: .0
         <tr><td>Google Code Scanner, ML Kit</td><td>Pairing QR code, document scanning and text recognition</td><td>Scanning and recognition run on the phone. Google components may send technical diagnostics to Google.</td></tr>
         <tr><td>Your phone's speech recognition</td><td>When you tap the microphone in Quick add</td><td>Your speech is handled by the phone's own speech service; its privacy terms apply.</td></tr>
         <tr><td>GitHub Pages (content updates)</td><td>Weekly</td><td>No personal information is sent. Like any website, the host may keep technical connection logs such as IP addresses.</td></tr>
-        <tr><td>HadeethEnc.com (hadith library)</td><td>At most once a day, when the app opens (follows the content update settings)</td><td>No personal information is sent; only hadith lists and texts are requested. Like any website, the server may keep technical connection logs such as IP addresses.</td></tr>
+        <tr><td>HadeethEnc.com (hadith library)</td><td>At most once a day, when the app opens; follows the content update and "Wi-Fi only" settings. The request goes straight from the phone, not through a Nidova server.</td><td>Only a language code, topic and hadith number are requested; no family information is sent. Like any website, HadeethEnc can see your IP address and the app name (FamilyHub).</td></tr>
         <tr><td>archive.org (LibriVox audiobooks)</td><td>When you play an audiobook</td><td>Only the audio file is requested; no family information is sent.</td></tr>
       </table></div>
     </section>
@@ -274,7 +274,7 @@ th { font-weight: 700; color: var(--muted); font-size: .8rem; letter-spacing: .0
         <li><strong>On the phone:</strong> Information stays until you delete it. You can delete individual records in the app; deletions reach paired phones too. Uninstalling removes all Nidova data and automatic backups from that phone.</li>
         <li><strong>Leaving the family:</strong> The phone deletes the family key and the list of paired devices, and sync stops. Records on that phone are not deleted; uninstall the app to remove them. Records on other family phones stay there.</li>
         <li><strong>Account deletion:</strong> Nidova has no server accounts, so there is no server account to delete.</li>
-        <li><strong>Sync server:</strong> If Nidova's shared server is switched on, the encrypted family package is deleted automatically 180 days after its last update. A parent can have it deleted at any time with Settings → Devices → "Delete the copy on the server"; everything on the phones stays. A member leaving the family does not delete the package on the server, because the family's other phones keep using it. The family's own server (Nidova's home server program) applies the same 180-day rule and the same delete request; whoever runs it can change the period.</li>
+        <li><strong>Sync server:</strong> On Nidova's shared server, the encrypted family package is deleted automatically 180 days after its last update. A parent can have it deleted at any time with Settings → Devices → "Delete the copy on the server"; everything on the phones stays. A member leaving the family does not delete the package on the server, because the family's other phones keep using it. The family's own server (Nidova's home server program) applies the same 180-day rule and the same delete request; whoever runs it can change the period.</li>
         <li><strong>Google Drive:</strong> The encrypted package stays in your own Drive's hidden app folder. You can delete it with "Delete hidden app data" in the Google Drive settings, or by removing Nidova's access in your Google account.</li>
         <li><strong>Backups:</strong> Weekly automatic backups are kept in the app's folder on the phone; the last 4 are kept. You choose where manual backups go, and they can be password-protected. The following are excluded from Android cloud backup: the family key, the session, women's health data, the journal and the assistant key.</li>
       </ul>
