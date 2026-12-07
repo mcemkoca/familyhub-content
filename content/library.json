@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-30",
+ "checked": "2026-12-07",
  "note": "Hikâyeler FamilyHub'ın kendi anlatımıdır ve telefonun sesiyle okunur. Sesli kitaplar LibriVox gönüllülerinin kamu malı (public domain) kayıtlarıdır; archive.org'dan dinlenir. Yeni kitaplar her hafta otomatik eklenir — dinlerken yanında olun.",
  "bands": [
   {
@@ -5399,6 +5399,665 @@
      "f": "fables_11_25_aesop_64kb.mp3",
      "t": "The Dog Chasing a Wolf",
      "s": 65
+    }
+   ],
+   "premium": true,
+   "auto": true
+  },
+  {
+   "id": "lv-natuurlijke-historie-1010-librivox",
+   "kind": "audio",
+   "lang": "nl",
+   "bands": [
+    "6-12"
+   ],
+   "title": "Natuurlijke Historie voor de Jeugd",
+   "author": "De Schoolmeester",
+   "minutes": 68,
+   "license": "public-domain",
+   "source": "LibriVox · archive.org",
+   "page": "https://archive.org/details/natuurlijke_historie_1010_librivox",
+   "base": "https://archive.org/download/natuurlijke_historie_1010_librivox/",
+   "tracks": [
+    {
+     "f": "historie_00_schoolmeester_64kb.mp3",
+     "t": "00 - Inleiding",
+     "s": 144
+    },
+    {
+     "f": "historie_01_schoolmeester_64kb.mp3",
+     "t": "01 - De Leeuw",
+     "s": 108
+    },
+    {
+     "f": "historie_02_schoolmeester_64kb.mp3",
+     "t": "02 - De Olifant",
+     "s": 368
+    },
+    {
+     "f": "historie_03_schoolmeester_64kb.mp3",
+     "t": "03 - Het Paard",
+     "s": 567
+    },
+    {
+     "f": "historie_04_schoolmeester_64kb.mp3",
+     "t": "04 - De Ezel",
+     "s": 45
+    },
+    {
+     "f": "historie_05_schoolmeester_64kb.mp3",
+     "t": "05 - De Ruiter",
+     "s": 48
+    },
+    {
+     "f": "historie_06_schoolmeester_64kb.mp3",
+     "t": "06 - De Koei",
+     "s": 290
+    },
+    {
+     "f": "historie_07_schoolmeester_64kb.mp3",
+     "t": "07 - Het Kalf",
+     "s": 102
+    },
+    {
+     "f": "historie_08_schoolmeester_64kb.mp3",
+     "t": "08 - Het Speenvarken",
+     "s": 101
+    },
+    {
+     "f": "historie_09_schoolmeester_64kb.mp3",
+     "t": "09 - De Hond",
+     "s": 138
+    },
+    {
+     "f": "historie_10_schoolmeester_64kb.mp3",
+     "t": "10 - De Kat",
+     "s": 530
+    },
+    {
+     "f": "historie_11_schoolmeester_64kb.mp3",
+     "t": "11 - De Aap",
+     "s": 120
+    },
+    {
+     "f": "historie_12_schoolmeester_64kb.mp3",
+     "t": "12 - De Vogels",
+     "s": 104
+    },
+    {
+     "f": "historie_13_schoolmeester_64kb.mp3",
+     "t": "13 - De Haan",
+     "s": 236
+    },
+    {
+     "f": "historie_14_schoolmeester_64kb.mp3",
+     "t": "14 - De Nachtegaal",
+     "s": 487
+    },
+    {
+     "f": "historie_15_schoolmeester_64kb.mp3",
+     "t": "15 - De Visch",
+     "s": 576
+    },
+    {
+     "f": "historie_16_schoolmeester_64kb.mp3",
+     "t": "16 - De Slang",
+     "s": 67
+    },
+    {
+     "f": "historie_17_schoolmeester_64kb.mp3",
+     "t": "17 - Eieren",
+     "s": 50
+    }
+   ],
+   "premium": true,
+   "auto": true
+  },
+  {
+   "id": "lv-elsje-1310-librivox",
+   "kind": "audio",
+   "lang": "nl",
+   "bands": [
+    "6-12"
+   ],
+   "title": "Elsje",
+   "author": "A.C. Kuiper",
+   "minutes": 366,
+   "license": "public-domain",
+   "source": "LibriVox · archive.org",
+   "page": "https://archive.org/details/elsje_1310_librivox",
+   "base": "https://archive.org/download/elsje_1310_librivox/",
+   "tracks": [
+    {
+     "f": "elsje_01_kuiper_64kb.mp3",
+     "t": "01 - Hoofdstuk 1 - Een vroolijke wandeling",
+     "s": 1367
+    },
+    {
+     "f": "elsje_02_kuiper_64kb.mp3",
+     "t": "02 - Hoofdstuk 2 - Zondagmorgen",
+     "s": 1361
+    },
+    {
+     "f": "elsje_03_kuiper_64kb.mp3",
+     "t": "03 - Hoofdstuk 3 - Gewichtige veranderingen",
+     "s": 1433
+    },
+    {
+     "f": "elsje_04_kuiper_64kb.mp3",
+     "t": "04 - Hoofdstuk 4 - Elsje of Lizzie",
+     "s": 1474
+    },
+    {
+     "f": "elsje_05_kuiper_64kb.mp3",
+     "t": "05 - Hoofdstuk 5 - van Top tot Teen herschapen",
+     "s": 1461
+    },
+    {
+     "f": "elsje_06_kuiper_64kb.mp3",
+     "t": "06 - Hoofdstuk 6 - Nieuwe Kennissen",
+     "s": 1583
+    },
+    {
+     "f": "elsje_07_kuiper_64kb.mp3",
+     "t": "07 - Hoofdstuk 7 - Ik bedank ervoor",
+     "s": 1345
+    },
+    {
+     "f": "elsje_08_kuiper_64kb.mp3",
+     "t": "08 - Hoofdstuk 8 - Feestavond",
+     "s": 1413
+    },
+    {
+     "f": "elsje_09_kuiper_64kb.mp3",
+     "t": "09 - Hoofdstuk 9 - Groot Verdriet",
+     "s": 1377
+    },
+    {
+     "f": "elsje_10_kuiper_64kb.mp3",
+     "t": "10 - Hoofdstuk 10 - Grootmama",
+     "s": 1329
+    },
+    {
+     "f": "elsje_11_kuiper_64kb.mp3",
+     "t": "11 - Hoofdstuk 11 - Evert Jacob Ferdinand Mors",
+     "s": 1393
+    },
+    {
+     "f": "elsje_12_kuiper_64kb.mp3",
+     "t": "12 - hoofdstuk 12 - Naar Buiten!",
+     "s": 1410
+    },
+    {
+     "f": "elsje_13_kuiper_64kb.mp3",
+     "t": "13 - hoofdstuk 13 - Koningin! Koningin!",
+     "s": 1865
+    },
+    {
+     "f": "elsje_14_kuiper_64kb.mp3",
+     "t": "14 - hoofdstuk 14 - Kindersproke",
+     "s": 1469
+    },
+    {
+     "f": "elsje_15_kuiper_64kb.mp3",
+     "t": "15 - hoofdstuk 15 - Cecile's Engagement",
+     "s": 1662
+    }
+   ],
+   "premium": true,
+   "auto": true
+  },
+  {
+   "id": "lv-fables-de-la-fontaine-04-jl-librivox",
+   "kind": "audio",
+   "lang": "fr",
+   "bands": [
+    "6-12"
+   ],
+   "title": "Fables de La Fontaine, livre 04",
+   "author": "Jean de La Fontaine",
+   "minutes": 58,
+   "license": "public-domain",
+   "source": "LibriVox · archive.org",
+   "page": "https://archive.org/details/fables_de_la_fontaine_04_jl_librivox",
+   "base": "https://archive.org/download/fables_de_la_fontaine_04_jl_librivox/",
+   "tracks": [
+    {
+     "f": "fables04_01_lafontaine_64kb.mp3",
+     "t": "01 - Le Lion amoureux",
+     "s": 190
+    },
+    {
+     "f": "fables04_02_lafontaine_64kb.mp3",
+     "t": "02 - Le Berger et la Mer",
+     "s": 129
+    },
+    {
+     "f": "fables04_03_lafontaine_64kb.mp3",
+     "t": "03 - La Mouche et la Fourmi",
+     "s": 184
+    },
+    {
+     "f": "fables04_04_lafontaine_64kb.mp3",
+     "t": "04 - Le Jardinier et son Seigneur",
+     "s": 263
+    },
+    {
+     "f": "fables04_05_lafontaine_64kb.mp3",
+     "t": "05 - L'ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂne et le ",
+     "s": 124
+    },
+    {
+     "f": "fables04_06_lafontaine_64kb.mp3",
+     "t": "06 - Le Combat des Rats et des Belettes",
+     "s": 155
+    },
+    {
+     "f": "fables04_07_lafontaine_64kb.mp3",
+     "t": "07 - Le Singe et le Dauphin",
+     "s": 152
+    },
+    {
+     "f": "fables04_08_lafontaine_64kb.mp3",
+     "t": "08 - LÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃ",
+     "s": 118
+    },
+    {
+     "f": "fables04_09_lafontaine_64kb.mp3",
+     "t": "09 - Le Geai parÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
+     "s": 79
+    },
+    {
+     "f": "fables04_10_lafontaine_64kb.mp3",
+     "t": "10 - Le Chameau et les BÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ",
+     "s": 92
+    },
+    {
+     "f": "fables04_11_lafontaine_64kb.mp3",
+     "t": "11 - La Grenouille et le Rat",
+     "s": 177
+    },
+    {
+     "f": "fables04_12_lafontaine_64kb.mp3",
+     "t": "12 - Tribut envoyÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ",
+     "s": 279
+    },
+    {
+     "f": "fables04_13_lafontaine_64kb.mp3",
+     "t": "13 - Le Cheval sÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ",
+     "s": 141
+    },
+    {
+     "f": "fables04_14_lafontaine_64kb.mp3",
+     "t": "14 - Le Renard et le Buste",
+     "s": 82
+    },
+    {
+     "f": "fables04_15_lafontaine_64kb.mp3",
+     "t": "15 - Le Loup, la ChÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃ",
+     "s": 124
+    },
+    {
+     "f": "fables04_16_lafontaine_64kb.mp3",
+     "t": "16 - Le Loup, la MÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃ",
+     "s": 156
+    },
+    {
+     "f": "fables04_17_lafontaine_64kb.mp3",
+     "t": "17 - Parole de Socrate",
+     "s": 86
+    },
+    {
+     "f": "fables04_18_lafontaine_64kb.mp3",
+     "t": "18 - Le Vieillard et ses Enfants",
+     "s": 231
+    },
+    {
+     "f": "fables04_19_lafontaine_64kb.mp3",
+     "t": "19 - LÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃ",
+     "s": 105
+    },
+    {
+     "f": "fables04_20_lafontaine_64kb.mp3",
+     "t": "20 - LÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃ",
+     "s": 177
+    },
+    {
+     "f": "fables04_21_lafontaine_64kb.mp3",
+     "t": "21 - LÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃ",
+     "s": 175
+    },
+    {
+     "f": "fables04_22_lafontaine_64kb.mp3",
+     "t": "22 - LÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃ",
+     "s": 273
+    }
+   ],
+   "premium": true,
+   "auto": true
+  },
+  {
+   "id": "lv-fables-de-la-fontaine-06-jl-librivox",
+   "kind": "audio",
+   "lang": "fr",
+   "bands": [
+    "6-12"
+   ],
+   "title": "Fables de La Fontaine, livre 6",
+   "author": "Jean de La Fontaine",
+   "minutes": 48,
+   "license": "public-domain",
+   "source": "LibriVox · archive.org",
+   "page": "https://archive.org/details/fables_de_la_fontaine_06_jl_librivox",
+   "base": "https://archive.org/download/fables_de_la_fontaine_06_jl_librivox/",
+   "tracks": [
+    {
+     "f": "fables06_01_lafontaine_64kb.mp3",
+     "t": "01 - Le PÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ",
+     "s": 185
+    },
+    {
+     "f": "fables06_02_lafontaine_64kb.mp3",
+     "t": "02 - Le Lion et le Chasseur",
+     "s": 105
+    },
+    {
+     "f": "fables06_03_lafontaine_64kb.mp3",
+     "t": "03 - PhÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃ",
+     "s": 182
+    },
+    {
+     "f": "fables06_04_lafontaine_64kb.mp3",
+     "t": "04 - Jupiter et le mÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ",
+     "s": 145
+    },
+    {
+     "f": "fables06_05_lafontaine_64kb.mp3",
+     "t": "05 - Le Cochet, le Chat et le Souriceau",
+     "s": 168
+    },
+    {
+     "f": "fables06_06_lafontaine_64kb.mp3",
+     "t": "06 - Le Renard, le Singe et les Animaux",
+     "s": 146
+    },
+    {
+     "f": "fables06_07_lafontaine_64kb.mp3",
+     "t": "07 - Le Mulet se vantant de sa gÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ",
+     "s": 84
+    },
+    {
+     "f": "fables06_08_lafontaine_64kb.mp3",
+     "t": "08 - Le Vieillard et l'Ane",
+     "s": 100
+    },
+    {
+     "f": "fables06_09_lafontaine_64kb.mp3",
+     "t": "09 - Le Cerf se voyant dans l'eau",
+     "s": 111
+    },
+    {
+     "f": "fables06_10_lafontaine_64kb.mp3",
+     "t": "10 - Le LiÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃ",
+     "s": 158
+    },
+    {
+     "f": "fables06_11_lafontaine_64kb.mp3",
+     "t": "11 - L'Ane et ses maÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ",
+     "s": 144
+    },
+    {
+     "f": "fables06_12_lafontaine_64kb.mp3",
+     "t": "12 - Le Soleil et les Grenouilles",
+     "s": 97
+    },
+    {
+     "f": "fables06_13_lafontaine_64kb.mp3",
+     "t": "13 - Le Villageois et le Serpent",
+     "s": 141
+    },
+    {
+     "f": "fables06_14_lafontaine_64kb.mp3",
+     "t": "14 - Le Lion malade et le Renard",
+     "s": 105
+    },
+    {
+     "f": "fables06_15_lafontaine_64kb.mp3",
+     "t": "15 - L'Oiseleur, l'Autour et l'Alouette",
+     "s": 104
+    },
+    {
+     "f": "fables06_16_lafontaine_64kb.mp3",
+     "t": "16 - Le Cheval et l'Ane",
+     "s": 98
+    },
+    {
+     "f": "fables06_17_lafontaine_64kb.mp3",
+     "t": "17 - Le Chien qui lÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃ",
+     "s": 73
+    },
+    {
+     "f": "fables06_18_lafontaine_64kb.mp3",
+     "t": "18 - Le Chartier embourbÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ",
+     "s": 155
+    },
+    {
+     "f": "fables06_19_lafontaine_64kb.mp3",
+     "t": "19 - Le Charlatan",
+     "s": 163
+    },
+    {
+     "f": "fables06_20_lafontaine_64kb.mp3",
+     "t": "20 - La Discorde",
+     "s": 121
+    },
+    {
+     "f": "fables06_21_lafontaine_64kb.mp3",
+     "t": "21 - La Jeune veuve",
+     "s": 190
+    },
+    {
+     "f": "fables06_22_lafontaine_64kb.mp3",
+     "t": "22 - Epilogue au livre 6",
+     "s": 77
+    }
+   ],
+   "premium": true,
+   "auto": true
+  },
+  {
+   "id": "lv-aesop-fables-volume-twelve-librivox",
+   "kind": "audio",
+   "lang": "en",
+   "bands": [
+    "6-12"
+   ],
+   "title": "Aesop's Fables, Volume 12 (Fables 276-284)",
+   "author": "Aesop",
+   "minutes": 11,
+   "license": "public-domain",
+   "source": "LibriVox · archive.org",
+   "page": "https://archive.org/details/aesop_fables_volume_twelve_librivox",
+   "base": "https://archive.org/download/aesop_fables_volume_twelve_librivox/",
+   "tracks": [
+    {
+     "f": "fables_12_01_aesop_64kb.mp3",
+     "t": "Grief and His Due",
+     "s": 72
+    },
+    {
+     "f": "fables_12_02_aesop_64kb.mp3",
+     "t": "The Hawk, The Kite, And The Pigeons",
+     "s": 47
+    },
+    {
+     "f": "fables_12_03_aesop_64kb.mp3",
+     "t": "The Woman and the Farmer",
+     "s": 133
+    },
+    {
+     "f": "fables_12_04_aesop_64kb.mp3",
+     "t": "Prometheus and the Making of Man",
+     "s": 75
+    },
+    {
+     "f": "fables_12_05_aesop_64kb.mp3",
+     "t": "The Swallow and the Crow",
+     "s": 74
+    },
+    {
+     "f": "fables_12_06_aesop_64kb.mp3",
+     "t": "The Hunter and the Horseman",
+     "s": 62
+    },
+    {
+     "f": "fables_12_07_aesop_64kb.mp3",
+     "t": "The Goatherd and the Wild Goats",
+     "s": 100
+    },
+    {
+     "f": "fables_12_08_aesop_64kb.mp3",
+     "t": "The Nightingale and The Swallow",
+     "s": 61
+    },
+    {
+     "f": "fables_12_09_aesop_64kb.mp3",
+     "t": "The Traveller and Fortune",
+     "s": 61
+    }
+   ],
+   "premium": true,
+   "auto": true
+  },
+  {
+   "id": "lv-jap-fairytales-0808-librivox",
+   "kind": "audio",
+   "lang": "en",
+   "bands": [
+    "6-12"
+   ],
+   "title": "Japanese Fairy Tales",
+   "author": "Yei Theodora Ozaki",
+   "minutes": 456,
+   "license": "public-domain",
+   "source": "LibriVox · archive.org",
+   "page": "https://archive.org/details/jap_fairytales_0808_librivox",
+   "base": "https://archive.org/download/jap_fairytales_0808_librivox/",
+   "tracks": [
+    {
+     "f": "japanesefairytales_00_ozaki_64kb.mp3",
+     "t": "00 - Preface",
+     "s": 195
+    },
+    {
+     "f": "japanesefairytales_01_ozaki_64kb.mp3",
+     "t": "01 - My Lord Bag of Rice",
+     "s": 960
+    },
+    {
+     "f": "japanesefairytales_02_ozaki_64kb.mp3",
+     "t": "02 - The Tongue-Cut Sparrow",
+     "s": 1268
+    },
+    {
+     "f": "japanesefairytales_03_ozaki_64kb.mp3",
+     "t": "03 - The Story of Urashima Taro, The Fisher Lad",
+     "s": 1491
+    },
+    {
+     "f": "japanesefairytales_04_ozaki_64kb.mp3",
+     "t": "04 - The Farmer and the Badger",
+     "s": 957
+    },
+    {
+     "f": "japanesefairytales_05_ozaki_64kb.mp3",
+     "t": "05 - The Shinansha, or The South Pointing Carriage",
+     "s": 480
+    },
+    {
+     "f": "japanesefairytales_06_ozaki_64kb.mp3",
+     "t": "06 - The Adventures of Kintaro, The Golden Boy",
+     "s": 1133
+    },
+    {
+     "f": "japanesefairytales_07_ozaki_64kb.mp3",
+     "t": "07 - The Story of Princess Hase",
+     "s": 1244
+    },
+    {
+     "f": "japanesefairytales_08_ozaki_64kb.mp3",
+     "t": "08 - The Story of the Man Who Did Not Wish to Die",
+     "s": 1045
+    },
+    {
+     "f": "japanesefairytales_09_ozaki_64kb.mp3",
+     "t": "09 - The Bamboo-Cutter and the Moon-Child",
+     "s": 2186
+    },
+    {
+     "f": "japanesefairytales_10_ozaki_64kb.mp3",
+     "t": "10 - The Mirror of Matsuyama",
+     "s": 2088
+    },
+    {
+     "f": "japanesefairytales_11_ozaki_64kb.mp3",
+     "t": "11 - The Goblin of Adachigahara",
+     "s": 652
+    },
+    {
+     "f": "japanesefairytales_12_ozaki_64kb.mp3",
+     "t": "12 - The Sagacious Monkey and the Boar",
+     "s": 356
+    },
+    {
+     "f": "japanesefairytales_13_ozaki_64kb.mp3",
+     "t": "13 - The Happy Hunter and the Skillful Fisher",
+     "s": 2403
+    },
+    {
+     "f": "japanesefairytales_14_ozaki_64kb.mp3",
+     "t": "14 - The Story of the Old Man Who Made Withered Trees to Flower",
+     "s": 1081
+    },
+    {
+     "f": "japanesefairytales_15_ozaki_64kb.mp3",
+     "t": "15 - The Jelly Fish and the Monkey",
+     "s": 1216
+    },
+    {
+     "f": "japanesefairytales_16_ozaki_64kb.mp3",
+     "t": "16 - The Quarrel of the Monkey and the Crab",
+     "s": 1081
+    },
+    {
+     "f": "japanesefairytales_17_ozaki_64kb.mp3",
+     "t": "17 - The White Hare and the Crocodiles",
+     "s": 862
+    },
+    {
+     "f": "japanesefairytales_18_ozaki_64kb.mp3",
+     "t": "18 - The Story of Prince Yamato Take",
+     "s": 2016
+    },
+    {
+     "f": "japanesefairytales_19_ozaki_64kb.mp3",
+     "t": "19 - Momotaro, or The Story of the Son of a Peach",
+     "s": 1669
+    },
+    {
+     "f": "japanesefairytales_20_ozaki_64kb.mp3",
+     "t": "20 - The Ogre of Rashomon",
+     "s": 845
+    },
+    {
+     "f": "japanesefairytales_21_ozaki_64kb.mp3",
+     "t": "21 - How an Old Man Lost his Wen",
+     "s": 869
+    },
+    {
+     "f": "japanesefairytales_22_ozaki_64kb.mp3",
+     "t": "22 - The Stones of Five Colors and The Empress Jokwa",
+     "s": 1247
     }
    ],
    "premium": true,
