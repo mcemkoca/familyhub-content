@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-07",
+ "checked": "2026-12-14",
  "note": "Hikâyeler FamilyHub'ın kendi anlatımıdır ve telefonun sesiyle okunur. Sesli kitaplar LibriVox gönüllülerinin kamu malı (public domain) kayıtlarıdır; archive.org'dan dinlenir. Yeni kitaplar her hafta otomatik eklenir — dinlerken yanında olun.",
  "bands": [
   {
@@ -6058,6 +6058,570 @@
      "f": "japanesefairytales_22_ozaki_64kb.mp3",
      "t": "22 - The Stones of Five Colors and The Empress Jokwa",
      "s": 1247
+    }
+   ],
+   "premium": true,
+   "auto": true
+  },
+  {
+   "id": "lv-sinterklaas-1010-librivox",
+   "kind": "audio",
+   "lang": "nl",
+   "bands": [
+    "6-12"
+   ],
+   "title": "St. Nikolaas en zijn knecht",
+   "author": "Jan Schenkman",
+   "minutes": 8,
+   "license": "public-domain",
+   "source": "LibriVox · archive.org",
+   "page": "https://archive.org/details/sinterklaas_1010_librivox",
+   "base": "https://archive.org/download/sinterklaas_1010_librivox/",
+   "tracks": [
+    {
+     "f": "stnikolaasenzijnknecht_00_schenkman_64kb.mp3",
+     "t": "St. Nikolaas en zijn Knecht",
+     "s": 488
+    }
+   ],
+   "premium": true,
+   "auto": true
+  },
+  {
+   "id": "lv-proeve-over-de-opvoeding-aan-de-nederlandsche-mo",
+   "kind": "audio",
+   "lang": "nl",
+   "bands": [
+    "6-12"
+   ],
+   "title": "Proeve over de opvoeding, aan de Nederlandsche moeders",
+   "author": "Betje Wolff",
+   "minutes": 124,
+   "license": "public-domain",
+   "source": "LibriVox · archive.org",
+   "page": "https://archive.org/details/proeve_over_de_opvoeding_aan_de_nederlandsche_moeders_1_librivox",
+   "base": "https://archive.org/download/proeve_over_de_opvoeding_aan_de_nederlandsche_moeders_1_librivox/",
+   "tracks": [
+    {
+     "f": "proeve_opvoeding_00_wolff_64kb.mp3",
+     "t": "00 - voorwoord",
+     "s": 1016
+    },
+    {
+     "f": "proeve_opvoeding_01_wolff_64kb.mp3",
+     "t": "01 - deel 1",
+     "s": 777
+    },
+    {
+     "f": "proeve_opvoeding_02_wolff_64kb.mp3",
+     "t": "02 - deel 2",
+     "s": 705
+    },
+    {
+     "f": "proeve_opvoeding_03_wolff_64kb.mp3",
+     "t": "03 - deel 3",
+     "s": 781
+    },
+    {
+     "f": "proeve_opvoeding_04_wolff_64kb.mp3",
+     "t": "04 - deel 4",
+     "s": 798
+    },
+    {
+     "f": "proeve_opvoeding_05_wolff_64kb.mp3",
+     "t": "05 - deel 5",
+     "s": 716
+    },
+    {
+     "f": "proeve_opvoeding_06_wolff_64kb.mp3",
+     "t": "06 - deel 6",
+     "s": 989
+    },
+    {
+     "f": "proeve_opvoeding_07_wolff_64kb.mp3",
+     "t": "07 - deel 7",
+     "s": 757
+    },
+    {
+     "f": "proeve_opvoeding_08_wolff_64kb.mp3",
+     "t": "08 - deel 8",
+     "s": 345
+    },
+    {
+     "f": "proeve_opvoeding_09_wolff_64kb.mp3",
+     "t": "09 - deel 9",
+     "s": 538
+    }
+   ],
+   "premium": true,
+   "auto": true
+  },
+  {
+   "id": "lv-fables-de-la-fontaine-05-jl-librivox",
+   "kind": "audio",
+   "lang": "fr",
+   "bands": [
+    "6-12"
+   ],
+   "title": "Fables de La Fontaine, livre 5",
+   "author": "Jean de La Fontaine",
+   "minutes": 43,
+   "license": "public-domain",
+   "source": "LibriVox · archive.org",
+   "page": "https://archive.org/details/fables_de_la_fontaine_05_jl_librivox",
+   "base": "https://archive.org/download/fables_de_la_fontaine_05_jl_librivox/",
+   "tracks": [
+    {
+     "f": "fables_vol05_01_lafontaine_64kb.mp3",
+     "t": "01 - Le bÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ»cheron ",
+     "s": 295
+    },
+    {
+     "f": "fables_vol05_02_lafontaine_64kb.mp3",
+     "t": "02 - Le pot de terre et le pot de fer",
+     "s": 124
+    },
+    {
+     "f": "fables_vol05_03_lafontaine_64kb.mp3",
+     "t": "03 - Le petit poisson et le pÃÂÃÂÃÂÃÂªcheur",
+     "s": 127
+    },
+    {
+     "f": "fables_vol05_04_lafontaine_64kb.mp3",
+     "t": "04 - Les oreilles du liÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃ",
+     "s": 117
+    },
+    {
+     "f": "fables_vol05_05_lafontaine_64kb.mp3",
+     "t": "05 - Le renard ayant la queue coupÃÂÃÂÃÂÃÂ©e",
+     "s": 112
+    },
+    {
+     "f": "fables_vol05_06_lafontaine_64kb.mp3",
+     "t": "06 - La vieille et les deux servantes",
+     "s": 145
+    },
+    {
+     "f": "fables_vol05_07_lafontaine_64kb.mp3",
+     "t": "07 - Le satyre et le passant",
+     "s": 112
+    },
+    {
+     "f": "fables_vol05_08_lafontaine_64kb.mp3",
+     "t": "08 - Le cheval et le loup",
+     "s": 157
+    },
+    {
+     "f": "fables_vol05_09_lafontaine_64kb.mp3",
+     "t": "09 - Le laboureur et ses enfants",
+     "s": 109
+    },
+    {
+     "f": "fables_vol05_10_lafontaine_64kb.mp3",
+     "t": "10 - La montagne qui accouche",
+     "s": 78
+    },
+    {
+     "f": "fables_vol05_11_lafontaine_64kb.mp3",
+     "t": "11 - La Fortune et le jeune enfant",
+     "s": 118
+    },
+    {
+     "f": "fables_vol05_12_lafontaine_64kb.mp3",
+     "t": "12 - Les mÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©decins",
+     "s": 78
+    },
+    {
+     "f": "fables_vol05_13_lafontaine_64kb.mp3",
+     "t": "13 - La poule aux oeufs d'or",
+     "s": 78
+    },
+    {
+     "f": "fables_vol05_14_lafontaine_64kb.mp3",
+     "t": "14 - L'ÃÂÃÂÃÂÃÂ¢ne portant des reliques",
+     "s": 71
+    },
+    {
+     "f": "fables_vol05_15_lafontaine_64kb.mp3",
+     "t": "15 - Le cerf et la vigne",
+     "s": 91
+    },
+    {
+     "f": "fables_vol05_16_lafontaine_64kb.mp3",
+     "t": "16 - Le serpent et la lime",
+     "s": 101
+    },
+    {
+     "f": "fables_vol05_17_lafontaine_64kb.mp3",
+     "t": "17 - Le liÃÂÃÂÃÂÃÂ¨vre et la perdrix",
+     "s": 123
+    },
+    {
+     "f": "fables_vol05_18_lafontaine_64kb.mp3",
+     "t": "18 - L'Aigle et le hibou",
+     "s": 181
+    },
+    {
+     "f": "fables_vol05_19_lafontaine_64kb.mp3",
+     "t": "19 - Le lion s'en allant en guerre",
+     "s": 111
+    },
+    {
+     "f": "fables_vol05_20_lafontaine_64kb.mp3",
+     "t": "20 - L'ours et les deux compagnons",
+     "s": 180
+    },
+    {
+     "f": "fables_vol05_21_lafontaine_64kb.mp3",
+     "t": "21 - L'ÃÂÃÂÃÂÃÂne vÃÂÃÂÃÂÃÂªtu de la peau du lion",
+     "s": 86
+    }
+   ],
+   "premium": true,
+   "auto": true
+  },
+  {
+   "id": "lv-compilation-de-contes-1904-librivox",
+   "kind": "audio",
+   "lang": "fr",
+   "bands": [
+    "6-12"
+   ],
+   "title": "Compilation de Contes",
+   "author": "Madame d' Aulnoy",
+   "minutes": 366,
+   "license": "public-domain",
+   "source": "LibriVox · archive.org",
+   "page": "https://archive.org/details/compilation_de_contes_1904_librivox",
+   "base": "https://archive.org/download/compilation_de_contes_1904_librivox/",
+   "tracks": [
+    {
+     "f": "contes_01_daulnoy_64kb.mp3",
+     "t": "01 - Gracieuse et Percinet",
+     "s": 2909
+    },
+    {
+     "f": "contes_02_daulnoy_64kb.mp3",
+     "t": "02 - Finette Cendron",
+     "s": 2391
+    },
+    {
+     "f": "contes_03_daulnoy_64kb.mp3",
+     "t": "03 - Le Nain jaune",
+     "s": 2755
+    },
+    {
+     "f": "contes_04_daulnoy_64kb.mp3",
+     "t": "04 - La Biche au bois",
+     "s": 1927
+    },
+    {
+     "f": "contes_05_daulnoy_64kb.mp3",
+     "t": "05 - La Biche au bois, suite",
+     "s": 2721
+    },
+    {
+     "f": "contes_06_daulnoy_64kb.mp3",
+     "t": "06 - La Chatte blanche",
+     "s": 2949
+    },
+    {
+     "f": "contes_07_daulnoy_64kb.mp3",
+     "t": "07 - La Chatte blanche, suite",
+     "s": 1805
+    },
+    {
+     "f": "contes_08_daulnoy_64kb.mp3",
+     "t": "08 - Le Prince Lutin",
+     "s": 2874
+    },
+    {
+     "f": "contes_09_daulnoy_64kb.mp3",
+     "t": "09 - Le Prince Lutin, suite",
+     "s": 1643
+    }
+   ],
+   "premium": true,
+   "auto": true
+  },
+  {
+   "id": "lv-childrensshortworksvol024-1709-librivox",
+   "kind": "audio",
+   "lang": "en",
+   "bands": [
+    "6-12"
+   ],
+   "title": "Children's Short Works Collection, Vol. 024",
+   "author": "Various",
+   "minutes": 112,
+   "license": "public-domain",
+   "source": "LibriVox · archive.org",
+   "page": "https://archive.org/details/childrensshortworksvol024_1709_librivox",
+   "base": "https://archive.org/download/childrensshortworksvol024_1709_librivox/",
+   "tracks": [
+    {
+     "f": "csw024_achildsdreamofastar_tfh_64kb.mp3",
+     "t": "01 - A Child's Dream of a Star",
+     "s": 578
+    },
+    {
+     "f": "csw024_braboandgiant_lr_64kb.mp3",
+     "t": "02 - Brabo and the Giant",
+     "s": 631
+    },
+    {
+     "f": "csw024_caliphandgardner_dg_64kb.mp3",
+     "t": "03 - The Caliph and the Gardener",
+     "s": 432
+    },
+    {
+     "f": "csw024_edithsteaparty_lt_64kb.mp3",
+     "t": "04 - Edith's Tea Party",
+     "s": 285
+    },
+    {
+     "f": "csw024_elvesandtheshoemaker_mjc_64kb.mp3",
+     "t": "05 - The Elves and the Shoemaker",
+     "s": 337
+    },
+    {
+     "f": "csw024_emperorsnewclothes_llee_64kb.mp3",
+     "t": "06 - The Emperor's New Clothes",
+     "s": 783
+    },
+    {
+     "f": "csw024_ghostwhowasafraid_dg_64kb.mp3",
+     "t": "07 - The Ghost Who Was Afraid of Being Bagged",
+     "s": 424
+    },
+    {
+     "f": "csw024_landlordsmistake_dg_64kb.mp3",
+     "t": "08 - The Landlord's Mistake",
+     "s": 262
+    },
+    {
+     "f": "csw024_magicflower_jo_64kb.mp3",
+     "t": "09 - The Magic Flower",
+     "s": 320
+    },
+    {
+     "f": "csw024_manwhowouldnotscold_dg_64kb.mp3",
+     "t": "10 - The Man Who Would Not Scold",
+     "s": 1081
+    },
+    {
+     "f": "csw024_newyear_kgb_64kb.mp3",
+     "t": "11 - The Story of the New Year",
+     "s": 488
+    },
+    {
+     "f": "csw024_peacockbutterflies_64kb.mp3",
+     "t": "12 - The Peacock Butterflies",
+     "s": 247
+    },
+    {
+     "f": "csw024_thetaleofpeterrabbit_gg_64kb.mp3",
+     "t": "13 - The Tale of Peter Rabbit",
+     "s": 342
+    },
+    {
+     "f": "csw024_tigerbrahmanjackal_jk_64kb.mp3",
+     "t": "14 - The Tiger, the Brahman, and the Jackal",
+     "s": 393
+    },
+    {
+     "f": "csw024_whichwastheking_dg_64kb.mp3",
+     "t": "15 - Which Was the King",
+     "s": 143
+    }
+   ],
+   "premium": true,
+   "auto": true
+  },
+  {
+   "id": "lv-lilac-fairy-0707-librivox",
+   "kind": "audio",
+   "lang": "en",
+   "bands": [
+    "6-12"
+   ],
+   "title": "The Lilac Fairy Book",
+   "author": "Andrew Lang",
+   "minutes": 588,
+   "license": "public-domain",
+   "source": "LibriVox · archive.org",
+   "page": "https://archive.org/details/lilac_fairy_0707_librivox",
+   "base": "https://archive.org/download/lilac_fairy_0707_librivox/",
+   "tracks": [
+    {
+     "f": "lilacfairybook_01_lang_64kb.mp3",
+     "t": "01 - Preface",
+     "s": 528
+    },
+    {
+     "f": "lilacfairybook_02_lang_64kb.mp3",
+     "t": "02 - Shifty Lad, Scotland",
+     "s": 1493
+    },
+    {
+     "f": "lilacfairybook_03_lang_64kb.mp3",
+     "t": "03 - The False Prince and the True, Portugal",
+     "s": 924
+    },
+    {
+     "f": "lilacfairybook_04_lang_64kb.mp3",
+     "t": "04 - The Jogi's Punishment, India",
+     "s": 835
+    },
+    {
+     "f": "lilacfairybook_05_lang_64kb.mp3",
+     "t": "05 - The Heart of a Monkey, Swahili",
+     "s": 1374
+    },
+    {
+     "f": "lilacfairybook_06_lang_64kb.mp3",
+     "t": "06 - Fairy Nurse, Ireland",
+     "s": 623
+    },
+    {
+     "f": "lilacfairybook_07_lang_64kb.mp3",
+     "t": "07 - Lost Paradise, France",
+     "s": 586
+    },
+    {
+     "f": "lilacfairybook_08_lang_64kb.mp3",
+     "t": "08 - How Brave Walter Hunted Wolves, Finland",
+     "s": 1165
+    },
+    {
+     "f": "lilacfairybook_09_lang_64kb.mp3",
+     "t": "09 - The King of the Waterfalls, Scotland",
+     "s": 1518
+    },
+    {
+     "f": "lilacfairybook_10_lang_64kb.mp3",
+     "t": "10 - A French Puck, France",
+     "s": 358
+    },
+    {
+     "f": "lilacfairybook_11_lang_64kb.mp3",
+     "t": "11 - The Three Crowns, Scotland",
+     "s": 1057
+    },
+    {
+     "f": "lilacfairybook_12_lang_64kb.mp3",
+     "t": "12 - The Very Bad Boy, France",
+     "s": 811
+    },
+    {
+     "f": "lilacfairybook_13_lang_64kb.mp3",
+     "t": "13 - The Brown Bear of Norway, Scotland",
+     "s": 1214
+    },
+    {
+     "f": "lilacfairybook_14_lang_64kb.mp3",
+     "t": "14 - Little Lasse, Finland",
+     "s": 1038
+    },
+    {
+     "f": "lilacfairybook_15_lang_64kb.mp3",
+     "t": "15 - Moti, Mid-East",
+     "s": 1104
+    },
+    {
+     "f": "lilacfairybook_16_lang_64kb.mp3",
+     "t": "16 - Enchanted Deer, Scotland",
+     "s": 1025
+    },
+    {
+     "f": "lilacfairybook_17_lang_64kb.mp3",
+     "t": "17 - A Fish Story, Australia",
+     "s": 341
+    },
+    {
+     "f": "lilacfairybook_18_lang_64kb.mp3",
+     "t": "18 - Wonderful Tune, Ireland",
+     "s": 925
+    },
+    {
+     "f": "lilacfairybook_19_lang_64kb.mp3",
+     "t": "19 - The Rich Brother and the Poor Brother, Portugal",
+     "s": 1193
+    },
+    {
+     "f": "lilacfairybook_20_lang_64kb.mp3",
+     "t": "20 - The One-Handed Girl, Swahili",
+     "s": 1745
+    },
+    {
+     "f": "lilacfairybook_21_lang_64kb.mp3",
+     "t": "21 - Bones of Djulung, Unknown",
+     "s": 591
+    },
+    {
+     "f": "lilacfairybook_22_lang_64kb.mp3",
+     "t": "22 - The Sea King's Gift, Finland",
+     "s": 1655
+    },
+    {
+     "f": "lilacfairybook_23_lang_64kb.mp3",
+     "t": "23 - The Raspberry Worm, Finland",
+     "s": 703
+    },
+    {
+     "f": "lilacfairybook_24_lang_64kb.mp3",
+     "t": "24 - The Stones of Plouhinec, France",
+     "s": 988
+    },
+    {
+     "f": "lilacfairybook_25_lang_64kb.mp3",
+     "t": "25 - The Castle of Kerglas, France",
+     "s": 1737
+    },
+    {
+     "f": "lilacfairybook_26_lang_64kb.mp3",
+     "t": "26 - The Battle of the Birds, Scotland",
+     "s": 1458
+    },
+    {
+     "f": "lilacfairybook_27_lang_64kb.mp3",
+     "t": "27 - Lady of the Fountain, Wales",
+     "s": 1821
+    },
+    {
+     "f": "lilacfairybook_28_lang_64kb.mp3",
+     "t": "28 - The Four Gifts, France",
+     "s": 1111
+    },
+    {
+     "f": "lilacfairybook_29_lang_64kb.mp3",
+     "t": "29 - Groac'h of Isle of Lok, France",
+     "s": 1027
+    },
+    {
+     "f": "lilacfairybook_30_lang_64kb.mp3",
+     "t": "30 - The Escape of the Mouse, Wales",
+     "s": 1018
+    },
+    {
+     "f": "lilacfairybook_31_lang_64kb.mp3",
+     "t": "31 - The Believing Husbands, Scotland",
+     "s": 425
+    },
+    {
+     "f": "lilacfairybook_32_lang_64kb.mp3",
+     "t": "32 - The Hoodie Crow, Scotland",
+     "s": 541
+    },
+    {
+     "f": "lilacfairybook_33_lang_64kb.mp3",
+     "t": "33 - The Brownie of The Lake, France",
+     "s": 737
+    },
+    {
+     "f": "lilacfairybook_34_lang_64kb.mp3",
+     "t": "34 - The Winning of Olwen, Wales",
+     "s": 1583
     }
    ],
    "premium": true,
