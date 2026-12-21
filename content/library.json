@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14",
+ "checked": "2026-12-21",
  "note": "Hikâyeler FamilyHub'ın kendi anlatımıdır ve telefonun sesiyle okunur. Sesli kitaplar LibriVox gönüllülerinin kamu malı (public domain) kayıtlarıdır; archive.org'dan dinlenir. Yeni kitaplar her hafta otomatik eklenir — dinlerken yanında olun.",
  "bands": [
   {
@@ -6622,6 +6622,322 @@
      "f": "lilacfairybook_34_lang_64kb.mp3",
      "t": "34 - The Winning of Olwen, Wales",
      "s": 1583
+    }
+   ],
+   "premium": true,
+   "auto": true
+  },
+  {
+   "id": "lv-fables-de-la-fontaine-09-jl-librivox",
+   "kind": "audio",
+   "lang": "fr",
+   "bands": [
+    "6-12"
+   ],
+   "title": "Fables de La Fontaine, livre 9",
+   "author": "Jean de La Fontaine",
+   "minutes": 52,
+   "license": "public-domain",
+   "source": "LibriVox · archive.org",
+   "page": "https://archive.org/details/fables_de_la_fontaine_09_jl_librivox",
+   "base": "https://archive.org/download/fables_de_la_fontaine_09_jl_librivox/",
+   "tracks": [
+    {
+     "f": "fables09_01_lafontaine_64kb.mp3",
+     "t": "01 - Le Depositaire infidele",
+     "s": 321
+    },
+    {
+     "f": "fables09_02_lafontaine_64kb.mp3",
+     "t": "02 - Les Deux Pigeons",
+     "s": 302
+    },
+    {
+     "f": "fables09_03_lafontaine_64kb.mp3",
+     "t": "03 - Le Singe et le Leopard",
+     "s": 149
+    },
+    {
+     "f": "fables09_04_lafontaine_64kb.mp3",
+     "t": "04 - Le Gland et la Citrouille",
+     "s": 148
+    },
+    {
+     "f": "fables09_05_lafontaine_64kb.mp3",
+     "t": "05 - L'Ecolier, le Pedant et le Maitre d'un jardin",
+     "s": 142
+    },
+    {
+     "f": "fables09_06_lafontaine_64kb.mp3",
+     "t": "06 - Le Statuaire et la statue de Jupiter",
+     "s": 133
+    },
+    {
+     "f": "fables09_07_lafontaine_64kb.mp3",
+     "t": "07 - La Souris metamorphosee en fille",
+     "s": 308
+    },
+    {
+     "f": "fables09_08_lafontaine_64kb.mp3",
+     "t": "08 - Le Fou qui vend la sagesse",
+     "s": 139
+    },
+    {
+     "f": "fables09_09_lafontaine_64kb.mp3",
+     "t": "09 - L'Huitre et les Plaideurs",
+     "s": 127
+    },
+    {
+     "f": "fables09_10_lafontaine_64kb.mp3",
+     "t": "10 - Le Loup et le Chien maigre",
+     "s": 136
+    },
+    {
+     "f": "fables09_11_lafontaine_64kb.mp3",
+     "t": "11 - Rien de trop",
+     "s": 125
+    },
+    {
+     "f": "fables09_12_lafontaine_64kb.mp3",
+     "t": "12 - Le Cierge",
+     "s": 101
+    },
+    {
+     "f": "fables09_13_lafontaine_64kb.mp3",
+     "t": "13 - Jupiter et le Passager",
+     "s": 148
+    },
+    {
+     "f": "fables09_14_lafontaine_64kb.mp3",
+     "t": "14 - Le Chat et le Renard",
+     "s": 158
+    },
+    {
+     "f": "fables09_15_lafontaine_64kb.mp3",
+     "t": "15 - Le Mari, la Femme et le Voleur",
+     "s": 152
+    },
+    {
+     "f": "fables09_16_lafontaine_64kb.mp3",
+     "t": "16 - Le Tresor et les deux Hommes",
+     "s": 161
+    },
+    {
+     "f": "fables09_17_lafontaine_64kb.mp3",
+     "t": "17 - Le Singe et le Chat",
+     "s": 136
+    },
+    {
+     "f": "fables09_18_lafontaine_64kb.mp3",
+     "t": "18 - Le Milan et le Rossignol",
+     "s": 105
+    },
+    {
+     "f": "fables09_19_lafontaine_64kb.mp3",
+     "t": "19 - Le Berger et son troupeau",
+     "s": 143
+    }
+   ],
+   "premium": true,
+   "auto": true
+  },
+  {
+   "id": "lv-fables-de-la-fontaine-11-jl-librivox",
+   "kind": "audio",
+   "lang": "fr",
+   "bands": [
+    "6-12"
+   ],
+   "title": "Fables de La Fontaine, livre 11",
+   "author": "Jean de La Fontaine",
+   "minutes": 38,
+   "license": "public-domain",
+   "source": "LibriVox · archive.org",
+   "page": "https://archive.org/details/fables_de_la_fontaine_11_jl_librivox",
+   "base": "https://archive.org/download/fables_de_la_fontaine_11_jl_librivox/",
+   "tracks": [
+    {
+     "f": "fables11_01_lafontaine_64kb.mp3",
+     "t": "01 - Le Lion",
+     "s": 226
+    },
+    {
+     "f": "fables11_02_lafontaine_64kb.mp3",
+     "t": "02 - Les Dieux voulant instruire un fils de Jupiter",
+     "s": 221
+    },
+    {
+     "f": "fables11_03_lafontaine_64kb.mp3",
+     "t": "03 - Le Fermier, le Chien et le Renard",
+     "s": 270
+    },
+    {
+     "f": "fables11_04_lafontaine_64kb.mp3",
+     "t": "04 - Le Songe d’un Habitant du Mogol",
+     "s": 200
+    },
+    {
+     "f": "fables11_05_lafontaine_64kb.mp3",
+     "t": "05 - Le Lion, le Singe, et les deux Anes",
+     "s": 296
+    },
+    {
+     "f": "fables11_06_lafontaine_64kb.mp3",
+     "t": "06 - Le Loup et le Renard",
+     "s": 202
+    },
+    {
+     "f": "fables11_07_lafontaine_64kb.mp3",
+     "t": "07 - Le Paysan du Danube",
+     "s": 356
+    },
+    {
+     "f": "fables11_08_lafontaine_64kb.mp3",
+     "t": "08 - Le Vieillard et les trois jeunes Hommes",
+     "s": 173
+    },
+    {
+     "f": "fables11_09_lafontaine_64kb.mp3",
+     "t": "09 - Les Souris et le Chat-Huant",
+     "s": 195
+    },
+    {
+     "f": "fables11_10_lafontaine_64kb.mp3",
+     "t": "10 - Epilogue",
+     "s": 117
+    }
+   ],
+   "premium": true,
+   "auto": true
+  },
+  {
+   "id": "lv-golden-goose-librivox",
+   "kind": "audio",
+   "lang": "en",
+   "bands": [
+    "6-12"
+   ],
+   "title": "The Golden Goose Book",
+   "author": "L. Leslie Brooke",
+   "minutes": 31,
+   "license": "public-domain",
+   "source": "LibriVox · archive.org",
+   "page": "https://archive.org/details/golden_goose_librivox",
+   "base": "https://archive.org/download/golden_goose_librivox/",
+   "tracks": [
+    {
+     "f": "golden_goose_1_brooke_64kb.mp3",
+     "t": "1 - The Golden Goose",
+     "s": 630
+    },
+    {
+     "f": "golden_goose_2_brooke_64kb.mp3",
+     "t": "2 - The Three Bears",
+     "s": 435
+    },
+    {
+     "f": "golden_goose_3_brooke_64kb.mp3",
+     "t": "3 - The Three Little Pigs",
+     "s": 349
+    },
+    {
+     "f": "golden_goose_4_brooke_64kb.mp3",
+     "t": "4 - Tom Thumb",
+     "s": 464
+    }
+   ],
+   "premium": true,
+   "auto": true
+  },
+  {
+   "id": "lv-childrensshortworks025-1804-librivox",
+   "kind": "audio",
+   "lang": "en",
+   "bands": [
+    "6-12"
+   ],
+   "title": "Children's Short Works, Vol. 025",
+   "author": "Various",
+   "minutes": 77,
+   "license": "public-domain",
+   "source": "LibriVox · archive.org",
+   "page": "https://archive.org/details/childrensshortworks025_1804_librivox",
+   "base": "https://archive.org/download/childrensshortworks025_1804_librivox/",
+   "tracks": [
+    {
+     "f": "csw025_bulka_nr_64kb.mp3",
+     "t": "02 - Bulka",
+     "s": 188
+    },
+    {
+     "f": "csw025_clarabarton_bbs_64kb.mp3",
+     "t": "11 - Clara Barton",
+     "s": 404
+    },
+    {
+     "f": "csw025_grayhare_nr_64kb.mp3",
+     "t": "04 - The Gray Hare",
+     "s": 258
+    },
+    {
+     "f": "csw025_hansinluck_tjb_64kb.mp3",
+     "t": "05 - Hans in Luck",
+     "s": 853
+    },
+    {
+     "f": "csw025_honoringparents_ngn_64kb.mp3",
+     "t": "13 - Honoring Parents",
+     "s": 381
+    },
+    {
+     "f": "csw025_louisamayalcott_bbs_64kb.mp3",
+     "t": "12 - Louisa May Alcott",
+     "s": 406
+    },
+    {
+     "f": "csw025_mrjeremyfisher_ar_64kb.mp3",
+     "t": "01 - The Tale of Mr. Jeremy Fisher",
+     "s": 306
+    },
+    {
+     "f": "csw025_oneaprilday_ar_64kb.mp3",
+     "t": "09 - One April Day",
+     "s": 759
+    },
+    {
+     "f": "csw025_snailrosetree_sb_64kb.mp3",
+     "t": "14 - The Snail and the Rose-Tree",
+     "s": 353
+    },
+    {
+     "f": "csw025_theantandthedove_hzf_64kb.mp3",
+     "t": "07 - The Ant and The Dove",
+     "s": 63
+    },
+    {
+     "f": "csw025_theleapfrog_bbs_64kb.mp3",
+     "t": "15 - The Leap-Frog",
+     "s": 266
+    },
+    {
+     "f": "csw025_themouseunderthegranary_hzf_64kb.mp3",
+     "t": "08 - The Mouse Under the Granary",
+     "s": 59
+    },
+    {
+     "f": "csw025_theoldmananddeath_hzf_64kb.mp3",
+     "t": "06 - The Old Man and Death",
+     "s": 53
+    },
+    {
+     "f": "csw025_thestagandthefawn_hzf_64kb.mp3",
+     "t": "10 - The Stag and the Fawn",
+     "s": 59
+    },
+    {
+     "f": "csw025_turtle_nr_64kb.mp3",
+     "t": "03 - The Turtle",
+     "s": 225
     }
    ],
    "premium": true,
