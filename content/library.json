@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21",
+ "checked": "2026-12-28",
  "note": "Hikâyeler FamilyHub'ın kendi anlatımıdır ve telefonun sesiyle okunur. Sesli kitaplar LibriVox gönüllülerinin kamu malı (public domain) kayıtlarıdır; archive.org'dan dinlenir. Yeni kitaplar her hafta otomatik eklenir — dinlerken yanında olun.",
  "bands": [
   {
@@ -6938,6 +6938,357 @@
      "f": "csw025_turtle_nr_64kb.mp3",
      "t": "03 - The Turtle",
      "s": 225
+    }
+   ],
+   "premium": true,
+   "auto": true
+  },
+  {
+   "id": "lv-fables-de-la-fontaine-02-jl-0809-librivox",
+   "kind": "audio",
+   "lang": "fr",
+   "bands": [
+    "6-12"
+   ],
+   "title": "Fables de La Fontaine, livre 02",
+   "author": "La Fontaine, Jean de",
+   "minutes": 48,
+   "license": "public-domain",
+   "source": "LibriVox · archive.org",
+   "page": "https://archive.org/details/fables_de_la_fontaine_02_jl_0809_librivox",
+   "base": "https://archive.org/download/fables_de_la_fontaine_02_jl_0809_librivox/",
+   "tracks": [
+    {
+     "f": "fables02_01_lafontaine_jl_64kb.mp3",
+     "t": "01 - Contre ceux qui ont le gout difficile",
+     "s": 226
+    },
+    {
+     "f": "fables02_02_lafontaine_jl_64kb.mp3",
+     "t": "02 - Conseil tenu par les Rats",
+     "s": 139
+    },
+    {
+     "f": "fables02_03_lafontaine_jl_64kb.mp3",
+     "t": "03 - Le Loup plaidant contre le Renard par-devant le Singe",
+     "s": 98
+    },
+    {
+     "f": "fables02_04_lafontaine_jl_64kb.mp3",
+     "t": "04 - Les Deux Taureaux et une Grenouille",
+     "s": 94
+    },
+    {
+     "f": "fables02_05_lafontaine_jl_64kb.mp3",
+     "t": "05 - La Chauve-Souris et les deux Belettes",
+     "s": 146
+    },
+    {
+     "f": "fables02_06_lafontaine_jl_64kb.mp3",
+     "t": "06 - L'Oiseau blesse d’une fleche",
+     "s": 71
+    },
+    {
+     "f": "fables02_07_lafontaine_jl_64kb.mp3",
+     "t": "07 - La Lice et sa Compagne",
+     "s": 96
+    },
+    {
+     "f": "fables02_08_lafontaine_jl_64kb.mp3",
+     "t": "08 - L'Aigle et l'Escarbot",
+     "s": 227
+    },
+    {
+     "f": "fables02_09_lafontaine_jl_64kb.mp3",
+     "t": "09 - Le Lion et le Moucheron",
+     "s": 157
+    },
+    {
+     "f": "fables02_10_lafontaine_jl_64kb.mp3",
+     "t": "10 - L'Ane charge d’eponges, et l’Ane charge de sel",
+     "s": 139
+    },
+    {
+     "f": "fables02_11_lafontaine_jl_64kb.mp3",
+     "t": "11 - Le Lion et le Rat",
+     "s": 86
+    },
+    {
+     "f": "fables02_12_lafontaine_jl_64kb.mp3",
+     "t": "12 - La Colombe et la Fourmi",
+     "s": 95
+    },
+    {
+     "f": "fables02_13_lafontaine_jl_64kb.mp3",
+     "t": "13 - L'Astrologue qui se laisse tomber dans un puit",
+     "s": 196
+    },
+    {
+     "f": "fables02_14_lafontaine_jl_64kb.mp3",
+     "t": "14 - Le Lievre et les Grenouilles",
+     "s": 148
+    },
+    {
+     "f": "fables02_15_lafontaine_jl_64kb.mp3",
+     "t": "15 - Le Coq et le Renard",
+     "s": 132
+    },
+    {
+     "f": "fables02_16_lafontaine_jl_64kb.mp3",
+     "t": "16 - Le Corbeau voulant imiter l'Aigle",
+     "s": 123
+    },
+    {
+     "f": "fables02_17_lafontaine_jl_64kb.mp3",
+     "t": "17 - Le Paon se plaignant a Junon",
+     "s": 121
+    },
+    {
+     "f": "fables02_18_lafontaine_jl_64kb.mp3",
+     "t": "18 - La Chatte metarmorphosee en Femme",
+     "s": 150
+    },
+    {
+     "f": "fables02_19_lafontaine_jl_64kb.mp3",
+     "t": "19 - Le Lion et l'Ane chassant",
+     "s": 124
+    },
+    {
+     "f": "fables02_20_lafontaine_jl_64kb.mp3",
+     "t": "20 - Testament explique par Esope",
+     "s": 293
+    }
+   ],
+   "premium": true,
+   "auto": true
+  },
+  {
+   "id": "lv-fables-de-la-fontaine-03-jl-0811-librivox",
+   "kind": "audio",
+   "lang": "fr",
+   "bands": [
+    "6-12"
+   ],
+   "title": "Fables de La Fontaine, livre 03",
+   "author": "La Fontaine, Jean de",
+   "minutes": 42,
+   "license": "public-domain",
+   "source": "LibriVox · archive.org",
+   "page": "https://archive.org/details/fables_de_la_fontaine_03_jl_0811_librivox",
+   "base": "https://archive.org/download/fables_de_la_fontaine_03_jl_0811_librivox/",
+   "tracks": [
+    {
+     "f": "fables03_01_lafontaine_jl_64kb.mp3",
+     "t": "01 - Le Meunier, son Fils et l'Ane",
+     "s": 388
+    },
+    {
+     "f": "fables03_02_lafontaine_jl_64kb.mp3",
+     "t": "02 - Les Membres et l'Estomac",
+     "s": 183
+    },
+    {
+     "f": "fables03_03_lafontaine_jl_64kb.mp3",
+     "t": "03 - Le Loup devenu berger",
+     "s": 131
+    },
+    {
+     "f": "fables03_04_lafontaine_jl_64kb.mp3",
+     "t": "04 - Les Grenouilles qui demandent un Roi",
+     "s": 138
+    },
+    {
+     "f": "fables03_05_lafontaine_jl_64kb.mp3",
+     "t": "05 - Le Renard et le Bouc",
+     "s": 137
+    },
+    {
+     "f": "fables03_06_lafontaine_jl_64kb.mp3",
+     "t": "06 - L'Aigle, la Laie et la Chatte",
+     "s": 175
+    },
+    {
+     "f": "fables03_07_lafontaine_jl_64kb.mp3",
+     "t": "07 - L'Ivrogne et sa Femme",
+     "s": 130
+    },
+    {
+     "f": "fables03_08_lafontaine_jl_64kb.mp3",
+     "t": "08 - La Goutte et l'Araignee",
+     "s": 184
+    },
+    {
+     "f": "fables03_09_lafontaine_jl_64kb.mp3",
+     "t": "09 - Le Loup et la Cigogne",
+     "s": 82
+    },
+    {
+     "f": "fables03_10_lafontaine_jl_64kb.mp3",
+     "t": "10 - Le Lion abattu par l'Homme",
+     "s": 68
+    },
+    {
+     "f": "fables03_11_lafontaine_jl_64kb.mp3",
+     "t": "11 - Le Renard et les Raisins",
+     "s": 58
+    },
+    {
+     "f": "fables03_12_lafontaine_jl_64kb.mp3",
+     "t": "12 - Le Cygne et le Cuisinier",
+     "s": 101
+    },
+    {
+     "f": "fables03_13_lafontaine_jl_64kb.mp3",
+     "t": "13 - Les Loups et les Brebis",
+     "s": 122
+    },
+    {
+     "f": "fables03_14_lafontaine_jl_64kb.mp3",
+     "t": "14 - Le Lion devenu vieux",
+     "s": 77
+    },
+    {
+     "f": "fables03_15_lafontaine_jl_64kb.mp3",
+     "t": "15 - Philomele et Progne",
+     "s": 112
+    },
+    {
+     "f": "fables03_16_lafontaine_jl_64kb.mp3",
+     "t": "16 - La Femme noyee",
+     "s": 126
+    },
+    {
+     "f": "fables03_17_lafontaine_jl_64kb.mp3",
+     "t": "17 - La Belette entree dans le grenier",
+     "s": 105
+    },
+    {
+     "f": "fables03_18_lafontaine_jl_64kb.mp3",
+     "t": "18 - Le Chat et un vieux Rat",
+     "s": 203
+    }
+   ],
+   "premium": true,
+   "auto": true
+  },
+  {
+   "id": "lv-happyprinceothertales-1705-librivox",
+   "kind": "audio",
+   "lang": "en",
+   "bands": [
+    "6-12"
+   ],
+   "title": "The Happy Prince and Other Tales (version 5)",
+   "author": "Oscar Wilde",
+   "minutes": 112,
+   "license": "public-domain",
+   "source": "LibriVox · archive.org",
+   "page": "https://archive.org/details/happyprinceothertales_1705_librivox",
+   "base": "https://archive.org/download/happyprinceothertales_1705_librivox/",
+   "tracks": [
+    {
+     "f": "happyprince_01_wilde_64kb.mp3",
+     "t": "01 - The Happy Prince",
+     "s": 1475
+    },
+    {
+     "f": "happyprince_02_wilde_64kb.mp3",
+     "t": "02 - The Nightingale and the Rose",
+     "s": 1032
+    },
+    {
+     "f": "happyprince_03_wilde_64kb.mp3",
+     "t": "03 - The Selfish Giant",
+     "s": 711
+    },
+    {
+     "f": "happyprince_04_wilde_64kb.mp3",
+     "t": "04 - The Devoted Friend",
+     "s": 1702
+    },
+    {
+     "f": "happyprince_05_wilde_64kb.mp3",
+     "t": "05 - The Remarkable Rocket",
+     "s": 1798
+    }
+   ],
+   "premium": true,
+   "auto": true
+  },
+  {
+   "id": "lv-american-fairytales-1104-librivox",
+   "kind": "audio",
+   "lang": "en",
+   "bands": [
+    "6-12"
+   ],
+   "title": "American Fairy Tales",
+   "author": "L. Frank Baum",
+   "minutes": 177,
+   "license": "public-domain",
+   "source": "LibriVox · archive.org",
+   "page": "https://archive.org/details/american_fairytales_1104_librivox",
+   "base": "https://archive.org/download/american_fairytales_1104_librivox/",
+   "tracks": [
+    {
+     "f": "americanfairytales_01_baum_64kb.mp3",
+     "t": "01 - The Box of Robbers",
+     "s": 1016
+    },
+    {
+     "f": "americanfairytales_02_baum_64kb.mp3",
+     "t": "02 - The Glass Dog",
+     "s": 925
+    },
+    {
+     "f": "americanfairytales_03_baum_64kb.mp3",
+     "t": "03 - The Queen of Quok",
+     "s": 1089
+    },
+    {
+     "f": "americanfairytales_04_baum_64kb.mp3",
+     "t": "04 - The Girl Who Owned a Bear",
+     "s": 828
+    },
+    {
+     "f": "americanfairytales_05_baum_64kb.mp3",
+     "t": "05 - The Enchanted Types",
+     "s": 720
+    },
+    {
+     "f": "americanfairytales_06_baum_64kb.mp3",
+     "t": "06 - The Laughing Hippopotamus",
+     "s": 1067
+    },
+    {
+     "f": "americanfairytales_07_baum_64kb.mp3",
+     "t": "07 - The Magic Bon Bons",
+     "s": 748
+    },
+    {
+     "f": "americanfairytales_08_baum_64kb.mp3",
+     "t": "08 - The Capture of Father Time",
+     "s": 868
+    },
+    {
+     "f": "americanfairytales_09_baum_64kb.mp3",
+     "t": "09 - The Wonderful Pump",
+     "s": 1112
+    },
+    {
+     "f": "americanfairytales_10_baum_64kb.mp3",
+     "t": "10 - The Dummy That Lived",
+     "s": 868
+    },
+    {
+     "f": "americanfairytales_11_baum_64kb.mp3",
+     "t": "11 - The King of the Polar Bears",
+     "s": 564
+    },
+    {
+     "f": "americanfairytales_12_baum_64kb.mp3",
+     "t": "12 - The Mandarin and the Butterfly",
+     "s": 799
     }
    ],
    "premium": true,
